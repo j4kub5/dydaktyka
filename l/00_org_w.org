@@ -6,7 +6,7 @@ Ocena końcowa z przedmiotu jest średnią ważoną:
 - ocena z ćwiczeń — waga 0,3 (30%),
 - ocena z wykładu (egzaminu) — waga 0,7 (70%).
 
-Warunkiem zaliczenia przedmiotu jest uzyskanie co najmniej 3,0 zarówno z ćwiczeń, jak i z egzaminu, po zastosowaniu sankcji. W przeciwnym razie ocena końcowa wynosi 2,0. Średnią ważoną ocen zaokrągla się do najbliższej oceny w obowiązującej skali (2,0; 3,0; 3,5; 4,0; 4,5; 5,0), a przy równej odległości — w górę.
+Warunkiem zaliczenia przedmiotu jest uzyskanie co najmniej 3,0 zarówno z ćwiczeń, jak i z egzaminu. W przeciwnym razie ocena końcowa wynosi 2,0. Średnią ważoną ocen zaokrągla się do najbliższej oceny w obowiązującej skali (2,0; 3,0; 3,5; 4,0; 4,5; 5,0), a przy równej odległości — w górę.
 
 Wynik egzaminu przelicza się na ocenę według skali procentowej. Żółte kartki otrzymane na wykładzie obniżają ocenę z egzaminu. Kartki z wykładu i ćwiczeń rozlicza się oddzielnie.
 

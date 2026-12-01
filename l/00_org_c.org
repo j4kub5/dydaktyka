@@ -4,7 +4,7 @@
 2. Aktywność: 50%
 3. Obecność — zgodnie z zasadami poniżej.
 
-Prezentacja i aktywność oceniane są w skali 0–100 punktów. Średnią ważoną punktów bez wcześniejszego zaokrąglania przelicza się na ocenę według poniższych progów, a następnie stosuje sankcje. Składniki nie muszą być niezależnie zaliczone. Żółte kartki otrzymane na ćwiczeniach obniżają ocenę z ćwiczeń. Zaliczenie wymaga oceny co najmniej 3,0 po zastosowaniu sankcji.
+Prezentacja i aktywność oceniane są w skali 0–100 punktów. Średnią ważoną punktów bez wcześniejszego zaokrąglania przelicza się na ocenę według poniższych progów, a następnie stosuje sankcje. Składniki nie muszą być niezależnie zaliczone. Żółte kartki otrzymane na ćwiczeniach obniżają ocenę z ćwiczeń. Zaliczenie wymaga oceny co najmniej 3,0.
 
 *** Skala ocen
 #+include: ../g/skala.org

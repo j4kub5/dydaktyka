@@ -10,7 +10,7 @@
 - Ostrożnie doradzaj innym.
 
 ** Szczególna zasada dotycząca żółtych kartek
-Żółtą kartkę należy odnotować w formularzu aktywności w dniu zajęć. Każda nieodnotowana kartka obniża ocenę o jeden stopień i nie jest wliczana do puli kartek rozliczanych parami. Sankcje stosuje się do oceny z danej formy zajęć po przeliczeniu punktów na ocenę. Kumulują się z sankcjami za nieobecności i mogą obniżyć ocenę do 2,0 (nie niżej).
+Żółtą kartkę należy odnotować w formularzu aktywności w dniu zajęć. Każda nieodnotowana kartka obniża ocenę o jeden stopień i nie jest wliczana do puli kartek rozliczanych parami. Sankcje stosuje się do oceny z danej formy zajęć po przeliczeniu punktów na ocenę. Kumulują się z sankcjami za nieobecności i mogą obniżyć ocenę do 2,0.
 
 ** Pytania i kontakt z prowadzącym
 - Przed zadaniem pytania sprawdź sylabus i udostępnione materiały.

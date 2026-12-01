@@ -33,7 +33,7 @@
 - presentation (weight 50%) - quality assesment
 - optional test (alternative to activity)
 
-Presentation and activity are scored on a scale of 0–100 points. If a student takes the optional test, use the higher of the activity score and the test percentage. Calculate the weighted average of the two scores without intermediate rounding, convert it to a grade using the thresholds below, and then apply any grade reductions. Neither component has to be passed separately. A grade of at least 3.0 after reductions is required to pass.
+Presentation and activity are scored on a scale of 0–100 points. If a student takes the optional test, use the higher of the activity score and the test percentage. Calculate the weighted average of the two scores without intermediate rounding, convert it to a grade using the thresholds below, and then apply any grade reductions. Neither component has to be passed separately. A grade of at least 3.0 is required to pass.
 
 *** Grading scale
 #+include: g/skala.org
