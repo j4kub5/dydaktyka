@@ -1,15 +1,15 @@
 | Nazwa              | Podręcznik      | Alternatywy   | Not. polska     | .py      | Z3 + .py |
 |--------------------+-----------------+---------------+----------------+---------------+----------------|
-| Kwant. ogólny      | \prod x             | \forall x           | \prod x            | =all(...)=      | =ForAll(x, P)=   |
-| Kwant. szczegółowy | \sum{} x             | \exists x           | \sum{} x            | =any(...)=      | =Exists(x, P)=   |
-| Negacja            | \sim{}p              | \neg{}p            | Np             | =not p=         | =Not(p)=         |
-| Koniunkcja         | p \cdot q           | p \wedge q; p & q  | Kpq            | =p and q=       | =And(p, q)=      |
-| Alt. nierozłączna  | p \vee q           | p + q         | Apq            | =p or q=        | =Or(p, q)=       |
-| Alt. rozłączna     | p \perp q          | p \oplus q        | NEpq           | =p != q=        | =Xor(p, q)=      |
-| Dysjunkcja         | p/q             | p \uparrow q         | Dpq            | =not (p and q)= | =Not(And(p, q))= |
-| Binegacja          | p \downarrow q           | \neg{}(p \vee q)      | NApq           | =not (p or q)=  | =Not(Or(p, q))=  |
-| Równoważność       | p \equiv q           | p \leftrightarrow q         | Epq            | =p == q=         | =p == q=          |
-| Implikacja         | p \sup q           | p \to q         | Cpq            | =not p or q=    | =Implies(p, q)=  |
+| Kwant. ogólny      | \prod x             | \forall x           | \prod x            | ~all(...)~      | ~ForAll(x, P)~   |
+| Kwant. szczegółowy | \sum{} x             | \exists x           | \sum{} x            | ~any(...)~      | ~Exists(x, P)~   |
+| Negacja            | \sim{}p              | \neg{}p            | Np             | ~not p~         | ~Not(p)~         |
+| Koniunkcja         | p \cdot q           | p \wedge q; p & q  | Kpq            | ~p and q~       | ~And(p, q)~      |
+| Alt. nierozłączna  | p \vee q           | p + q         | Apq            | ~p or q~        | ~Or(p, q)~       |
+| Alt. rozłączna     | p \perp q          | p \oplus q        | NEpq           | ~p != q~        | ~Xor(p, q)~      |
+| Dysjunkcja         | p/q             | p \uparrow q         | Dpq            | ~not (p and q)~ | ~Not(And(p, q))~ |
+| Binegacja          | p \downarrow q           | \neg{}(p \vee q)      | NApq           | ~not (p or q)~  | ~Not(Or(p, q))~  |
+| Równoważność       | p \equiv q           | p \leftrightarrow q         | Epq            | ~p == q~         | ~p == q~          |
+| Implikacja         | p \sup q           | p \to q         | Cpq            | ~not p or q~    | ~Implies(p, q)~  |
 | Konieczność        | \(\Box p\)      | —             | Lp             | —             | —              |
 | Możliwość          | \(\diamond p\)         | —             | Mp             | —             | —              |
 | Wynikanie logiczne | \(p \models q\) | —             | —              | —             | —              |
