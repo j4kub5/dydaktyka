@@ -1,14 +1,22 @@
-W nawiasach oznaczono alternatywne symbole.
+| Nazwa                       | Symbol podstawowy | Alternatywy         | Notacja polska | Python          | Z3 (Python)      |
+|-----------------------------+-------------------+---------------------+----------------+-----------------+------------------|
+| Kwantyfikator ogólny        | \prod x           | \forall x           | —              | =all(...)=      | =ForAll(x, P)=   |
+| Kwantyfikator szczegółowy   | \sum{} x          | \exists x           | —              | =any(...)=      | =Exists(x, P)=   |
+| Negacja                     | \sim{}p           | \neg{}p             | Np             | =not p=         | =Not(p)=         |
+| Koniunkcja                  | p \cdot q         | p \wedge q; p \& q  | Kpq            | =p and q=       | =And(p, q)=      |
+| Alternatywa nierozłączna    | p \vee q          | p + q               | Apq            | =p or q=        | =Or(p, q)=       |
+| Alternatywa rozłączna (XOR) | p \perp q         | p \oplus q          | NEpq           | =p != q=        | =Xor(p, q)=      |
+| Dysjunkcja (NAND)           | p/q               | p \uparrow q        | Dpq            | =not (p and q)= | =Not(And(p, q))= |
+| Binegacja (NOR)             | p \downarrow q    | \neg{}(p \vee q)    | NApq           | =not (p or q)=  | =Not(Or(p, q))=  |
+| Równoważność                | p \equiv q        | p \leftrightarrow q | Epq            | =p == q=        | =p == q=         |
+| Implikacja                  | p \sup q          | p \to q             | Cpq            | =not p or q=    | =Implies(p, q)=  |
+| Konieczność                 | \(\Box p\)        | —                   | Lp             | —               | —                |
+| Możliwość                   | \(\diamond p\)    | —                   | Mp             | —               | —                |
+| Wynikanie logiczne          | \(p \models q\)   | —                   | —              | —               | —                |
+| Dowodliwość                 | \(p \vdash q\)    | —                   | —              | —               | —                |
 
-- Kwantyfikator ogólny: \prod x (\forall)
-- Kwantyfikator szczegółowy: \sum{} x (\exists)
-- Negacja: \sim{}p (\neg{}p)
-- Koniunkcja: p \cdot q (p \wedge q; Kpq; p & q; &&)
-- Implikacja: p \sup q (p \to  q)
-- Alternatywa nierozłączna: p \vee q (p + q; Apq; ||)
-- Alternatywa rozłączna: p \perp q (p \oplus q; XOR)
-- Dysjunkcja: p / q (p \uparrow q; NAND)
-- Binegacja: p \downarrow q (NOR)
-- Równoważność: p \equiv q (p \leftrightarrow q)
-- Konieczność: \(\Box{}p\)
-- Możliwość: \(\diamond{}p\)
+- Notacja polska (Łukasiewicza): funktor poprzedza argumenty. XOR zapisano jako NEpq (negacja równoważności), NOR jako NApq (negacja alternatywy). L i M to konwencjonalne rozszerzenie modalne. Zob. [[https://plato.stanford.edu/entries/lukasiewicz/polish-notation.html][Stanford Encyclopedia of Philosophy — Polish notation]].
+- W Pythonie p i q mają typ bool; w Z3 są formułami logicznymi (BoolRef). P jest formułą związaną z x przez kwantyfikator. Pythonowe all i any odpowiadają kwantyfikacji jedynie nad jawnie iterowanymi elementami (np. skończonej dziedziny).
+- W innych językach programowania spotyka się && oraz ||.
+- Symbol \perp oznacza tutaj alternatywę rozłączną, lecz w innych konwencjach może oznaczać fałsz.
+- \(\models\) oznacza wynikanie semantyczne, \(\vdash\) — dowodliwość w danym systemie formalnym. Nie są to funktory prawdziwościowe. Z3 pozwala sprawdzać wynikanie w KRZ przez niespełnialność koniunkcji przesłanek i negacji wniosku.
