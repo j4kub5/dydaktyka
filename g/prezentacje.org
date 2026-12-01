@@ -9,8 +9,9 @@
 - Dołącz bibliografię lub slajd referencyjny na końcu prezentacji.
 
 ** Integracja AI
-- Wykorzystanie narzędzi AI w procesie prezentacji
-- Udokumentuj, w jaki sposób wykorzystano sztuczną inteligencję (np. do badań, projektowania slajdów, generowania treści)
+- Korzystanie z AI jest dozwolone, ale nieobowiązkowe.
+- Odpowiadasz za całą treść prezentacji; samodzielnie weryfikuj fakty i źródła. AI nie jest źródłem akademickim. Musisz rozumieć prezentowany materiał i umieć odpowiadać na pytania bez AI.
+- Na końcu prezentacji wskaż użyte narzędzia AI i cel ich wykorzystania albo zadeklaruj, że nie korzystano z AI.
 
 ** Udostępnianie plików i konwencja nazewnictwa
 - Udostępniaj prezentacje na kanale Teams przed prezentacją.

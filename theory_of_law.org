@@ -28,6 +28,8 @@ SCHEDULED: <2026-10-05 Mon>
    - final test (weight 50%) OR activity (weight 50%, based on the form in ’Questions’ section)
    - presentation (weight 50%)
 
+Presentation and activity are scored on a scale of 0–100 points. If a student takes the optional test, use the higher of the activity score and the test percentage. Calculate the weighted average of the two scores without intermediate rounding, convert it to a grade using the thresholds below, and then apply any grade reductions. Neither component has to be passed separately. A grade of at least 3.0 is required to pass.
+
 #+include: g/questions.org
 
 *** Grading scale
