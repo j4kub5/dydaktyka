@@ -1,0 +1,25 @@
+name: Check PDF freshness
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Test dependency checks
+        run: python3 .github/scripts/check_pdf.py --test
+      - name: Warn about PDFs requiring manual export
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          if [ "$BASE" = "0000000000000000000000000000000000000000" ]; then
+            BASE=$(git rev-list --max-parents=0 "$HEAD" | head -n 1)
+          fi
+          python3 .github/scripts/check_pdf.py "$BASE" "$HEAD"

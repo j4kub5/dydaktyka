@@ -5,4 +5,4 @@
 - Failure to complete the form on the day of the class has the same effect as not responding when attendance is checked orally.
 
 ** Absences
-Two absences are allowed. Each additional absence lowers the final grade to the next lower grade on the applicable grading scale.
+Two absences are allowed. Each additional absence lowers the grade for the relevant class (after converting scores to a grade) to the next lower grade on the applicable grading scale.

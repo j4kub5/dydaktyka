@@ -5,4 +5,4 @@
 - Niewypełnienie formularza w dniu zajęć ma taki sam skutek jak brak odpowiedzi przy ustnym sprawdzaniu obecności.
 
 ** Nieobecności
-Dopuszczalne są dwie nieobecności. Każda kolejna nieobecność obniża ocenę końcową do następnej niższej oceny w obowiązującej skali.
+Dopuszczalne są dwie nieobecności. Każda kolejna nieobecność obniża ocenę z danej formy zajęć (po przeliczeniu punktów na ocenę, przed obliczeniem oceny końcowej z przedmiotu) do następnej niższej oceny w obowiązującej skali.
