@@ -56,9 +56,9 @@ terminów urlopu promotora.
 W zakresie, w jakim korzystanie z AI wymaga uzgodnienia z promotorem,
 promotor zezwala na jej wykorzystanie w zakresie dopuszczalnym przez
 obowiązujące przepisy Uniwersytetu Łódzkiego, z zachowaniem wymogów
-określonych w tych przepisach.
+określonych w tych przepisach:
 
-[[https://baw.uni.lodz.pl/432-hasla/d/59142/5/][Zarządzenie nr 73 Rektora UŁ z 16 lutego 2026 r. w sprawie zasad korzystania z AI w procesie kształcenia i dyplomowania]].
+- [[https://baw.uni.lodz.pl/432-hasla/d/59142/5/][Zarządzenie nr 73 Rektora UŁ z 16 lutego 2026 r. w sprawie zasad korzystania z AI w procesie kształcenia i dyplomowania]].
 
 * Praca licencjacka a magisterska
 Często pojawia się pytanie o to jaka jest różnica pomiędzy pracą
