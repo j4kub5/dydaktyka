@@ -3,7 +3,7 @@
 | Kwant. ogólny      | \prod x             | \forall x           | \prod x            | =all(...)=      | =ForAll(x, P)=   |
 | Kwant. szczegółowy | \sum{} x             | \exists x           | \sum{} x            | =any(...)=      | =Exists(x, P)=   |
 | Negacja            | \sim{}p              | \neg{}p            | Np             | =not p=         | =Not(p)=         |
-| Koniunkcja         | p \cdot q           | p \wedge q; p \& q | Kpq            | =p and q=       | =And(p, q)=      |
+| Koniunkcja         | p \cdot q           | p \wedge q; p & q  | Kpq            | =p and q=       | =And(p, q)=      |
 | Alt. nierozłączna  | p \vee q           | p + q         | Apq            | =p or q=        | =Or(p, q)=       |
 | Alt. rozłączna     | p \perp q          | p \oplus q        | NEpq           | =p != q=        | =Xor(p, q)=      |
 | Dysjunkcja         | p/q             | p \uparrow q         | Dpq            | =not (p and q)= | =Not(And(p, q))= |
@@ -32,19 +32,6 @@
 | Binegacja                        | Joint denial; non-disjunction (NOR)    |
 | Równoważność                     | Equivalence                            |
 | Implikacja                       | Implication                            |
-
-Nazwy polskie według Z. Ziembińskiego, /Logika praktyczna/, rozdz. VII
-([[https://emp0pwn0storage0prod.blob.core.windows.net/kipwnaddons/4272.pdf][spis treści PWN]]).
-Binegacja stanowi uzupełnienie terminologii podręcznika (por.
-S. Lewandowski i in., /Logika dla prawników/, pod red. A. Malinowskiego).
-Nazwy angielskie według /Stanford Encyclopedia of Philosophy/:
-[[https://plato.stanford.edu/entries/lukasiewicz/polish-notation.html][Łukasiewicz's Parenthesis-Free or Polish Notation]],
-[[https://plato.stanford.edu/entries/disjunction/][Disjunction]] oraz
-[[https://plato.stanford.edu/archives/fall2023/entries/logic-combinatory/][Combinatory Logic]].
-
-Dodatkowe odpowiedniki /non-conjunction/ i /non-disjunction/ według
-anglojęzycznej Wikipedii: [[https://en.wikipedia.org/wiki/Sheffer_stroke][Sheffer stroke]] oraz
-[[https://en.wikipedia.org/wiki/Logical_NOR][Logical NOR]].
 
 Uwaga: angielskie /disjunction/ oznacza alternatywę nierozłączną,
 a nie dysjunkcję (NAND) w terminologii Ziembińskiego.
