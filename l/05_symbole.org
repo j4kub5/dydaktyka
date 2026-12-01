@@ -22,16 +22,16 @@
 
 *Terminologia polsko-angielska funktorów prawdziwościowych*
 
-| Nazwa polska             | Nazwa angielska                        |
-|--------------------------+----------------------------------------|
-| Negacja                  | Negation                               |
-| Koniunkcja               | Conjunction                            |
-| Alternatywa nierozłączna | Disjunction                            |
-| Alternatywa rozłączna    | Exclusive disjunction (XOR)            |
-| Dysjunkcja               | Sheffer stroke; non-conjunction (NAND) |
-| Binegacja                | Joint denial; non-disjunction (NOR)    |
-| Równoważność             | Equivalence                            |
-| Implikacja               | Implication                            |
+| Nazwa polska                     | Nazwa angielska                        |
+|----------------------------------+----------------------------------------|
+| Negacja                          | Negation                               |
+| Koniunkcja                       | Conjunction                            |
+| Alternatywa nierozłączna         | Disjunction                            |
+| Alternatywa rozłączna            | Exclusive disjunction (XOR)            |
+| Dysjunkcja (niewspółzachodzenie) | Sheffer stroke; non-conjunction (NAND) |
+| Binegacja                        | Joint denial; non-disjunction (NOR)    |
+| Równoważność                     | Equivalence                            |
+| Implikacja                       | Implication                            |
 
 Nazwy polskie według Z. Ziembińskiego, /Logika praktyczna/, rozdz. VII
 ([[https://emp0pwn0storage0prod.blob.core.windows.net/kipwnaddons/4272.pdf][spis treści PWN]]).
