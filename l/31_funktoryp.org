@@ -203,7 +203,10 @@ Demonstracja: zbuduj negację i koniunkcję z bramek NAND.
 | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 0 | 0 | 0 |
 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 1 | 1 |
 
-*** Logika w informatyce
+*** Logika w wykonaniu maszyny
+
+*Materiał dodatkowy dla zainteresowanych.*
+
 W Pythonie wartości typu bool to True i False. Dla argumentów typu bool: not — negacja, and — koniunkcja, or — alternatywa nierozłączna, != — alternatywa rozłączna, == — równoważność. Implikację zapisujemy jako not p or q.
 Z3 to solver pozwalający automatycznie sprawdzać, czy formuła ma model (spełniające ją wartościowanie). Wynik sat oznacza istnienie modelu, unsat — jego brak. Do demonstracji potrzebny jest Python i pakiet z3-solver (instalowany w środowisku Pythona). Studenci nie muszą ich instalować.
 
