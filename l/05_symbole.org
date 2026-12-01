@@ -22,16 +22,16 @@
 
 *Terminologia polsko-angielska funktorów prawdziwościowych*
 
-| Nazwa polska             | Nazwa angielska              |
-|--------------------------+------------------------------|
-| Negacja                  | Negation                     |
-| Koniunkcja               | Conjunction                  |
-| Alternatywa nierozłączna | Disjunction                  |
-| Alternatywa rozłączna    | Exclusive disjunction (XOR)  |
-| Dysjunkcja               | Sheffer stroke (NAND)        |
-| Binegacja                | Peirce's joint denial (NOR)  |
-| Równoważność             | Equivalence                  |
-| Implikacja               | Implication                  |
+| Nazwa polska             | Nazwa angielska                        |
+|--------------------------+----------------------------------------|
+| Negacja                  | Negation                               |
+| Koniunkcja               | Conjunction                            |
+| Alternatywa nierozłączna | Disjunction                            |
+| Alternatywa rozłączna    | Exclusive disjunction (XOR)            |
+| Dysjunkcja               | Sheffer stroke; non-conjunction (NAND) |
+| Binegacja                | Joint denial; non-disjunction (NOR)    |
+| Równoważność             | Equivalence                            |
+| Implikacja               | Implication                            |
 
 Nazwy polskie według Z. Ziembińskiego, /Logika praktyczna/, rozdz. VII
 ([[https://emp0pwn0storage0prod.blob.core.windows.net/kipwnaddons/4272.pdf][spis treści PWN]]).
@@ -41,6 +41,10 @@ Nazwy angielskie według /Stanford Encyclopedia of Philosophy/:
 [[https://plato.stanford.edu/entries/lukasiewicz/polish-notation.html][Łukasiewicz's Parenthesis-Free or Polish Notation]],
 [[https://plato.stanford.edu/entries/disjunction/][Disjunction]] oraz
 [[https://plato.stanford.edu/archives/fall2023/entries/logic-combinatory/][Combinatory Logic]].
+
+Dodatkowe odpowiedniki /non-conjunction/ i /non-disjunction/ według
+anglojęzycznej Wikipedii: [[https://en.wikipedia.org/wiki/Sheffer_stroke][Sheffer stroke]] oraz
+[[https://en.wikipedia.org/wiki/Logical_NOR][Logical NOR]].
 
 Uwaga: angielskie /disjunction/ oznacza alternatywę nierozłączną,
 a nie dysjunkcję (NAND) w terminologii Ziembińskiego.
