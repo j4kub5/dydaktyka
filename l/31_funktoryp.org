@@ -1,145 +1,315 @@
 ** Funktory prawdziwościowe
 *Rozdział w podręczniku:* 7
 
-*** Wartości logiczne funktorów prawdziwościowych
+*** Klasyczny rachunek zdań (KRZ)
+- Dwuwartościowość: każde zdanie ma jedną z dwóch wartości logicznych, prawdę (1) albo fałsz (0).
+- Funktor prawdziwościowy: funktor zdaniotwórczy od argumentów zdaniowych, którego wynik zależy wyłącznie od wartości logicznych argumentów. Jest to funkcja na wartościach logicznych.
+- Ekstensjonalność: zastąpienie argumentu zdaniem o tej samej wartości logicznej nie zmienia wartości zdania złożonego. Intensjonalność: w kontekstach takich jak „Jan sądzi, że…” taka zamiana nie musi zachowywać prawdziwości.
+  + Warszawa jest stolicą Polski i 2 + 2 = 4: oba zdania są prawdziwe, ale Jan może wierzyć w jedno, a nie wierzyć w drugie.
 
-| p | q | \sim{}p | p\vee{}q | p\cdot{}q | p\sup{}q | p\perp{}q | p\equiv{}q | p\downarrow{}q | p/q |
-|---+---+----+-----+-----+-----+------+-----+-----+-----|
-| 0 | 0 |  1 |   0 |   0 |   1 |    0 |   1 |   1 |   1 |
-| 0 | 1 |  1 |   1 |   0 |   1 |    1 |   0 |   0 |   1 |
-| 1 | 0 |  0 |   1 |   0 |   0 |    1 |   0 |   0 |   1 |
-| 1 | 1 |  0 |   1 |   1 |   1 |    0 |   1 |   0 |   0 |
+*** Funktory prawdziwościowe w przykładach
+Zachowujemy podstawową notację podręcznika; w nawiasach podano współczesne odpowiedniki.
 
-*** Funktory prawdziwościowe w przykładach
 **** Negacja
+\sim{}p (\neg{}p) — Prawdziwa wtedy i tylko wtedy, gdy p jest fałszywe.
 
 Nieprawda, że na trawniku leży śnieg.
 
 | p | \sim{}p |
-|---+----|
-| 0 |  1 |
-| 1 |  0 |
+|---+---|
+| 0 | 1 |
+| 1 | 0 |
+
+**** Koniunkcja
+p \cdot q (p \wedge q) — Prawdziwa wtedy i tylko wtedy, gdy oba argumenty są prawdziwe.
+
+Pada deszcz i ulica jest mokra.
+
+| p | q | p \cdot q |
+|---+---+---|
+| 0 | 0 | 0 |
+| 0 | 1 | 0 |
+| 1 | 0 | 0 |
+| 1 | 1 | 1 |
 
 **** Alternatywa nierozłączna
+p \vee q — Prawdziwa, gdy przynajmniej jeden argument jest prawdziwy (również gdy oba są prawdziwe).
 
 Na trawniku leży śnieg lub jest lato.
 
 | p | q | p \vee q |
-|---+---+-------|
-| 1 | 0 |     1 |
-| 0 | 1 |     1 |
-| 1 | 1 |     1 |
-| 0 | 0 |     0 |
-
-**** Koniunkcja
-
-Pada deszcz i ulica jest mokra.
-
-| p | q | p \cdot q |
-|---+---+-------|
-| 1 | 1 |     1 |
-| 0 | 0 |     0 |
-| 1 | 0 |     0 |
-| 0 | 1 |     0 |
+|---+---+---|
+| 0 | 0 | 0 |
+| 0 | 1 | 1 |
+| 1 | 0 | 1 |
+| 1 | 1 | 1 |
 
 **** Alternatywa rozłączna
+p \perp q (p \oplus q) — Prawdziwa wtedy i tylko wtedy, gdy dokładnie jeden argument jest prawdziwy.
 
-1. Pójdziemy na lody albo pójdziemy do kina.
-2. Przestępstwo jest zbrodnią *albo* występkiem. (art. 7 § 1 k.k.)
-3. Czyn zabroniony popełniony jest nieumyślnie, jeżeli sprawca nie mając zamiaru jego popełnienia, popełnia go jednak na skutek niezachowania ostrożności wymaganej w danych okolicznościach, mimo że możliwość popełnienia tego czynu *przewidywał albo mógł przewidzieć*. (art. 9 § 2 k.k.) -- zastanów się, czy w tym przykładzie słowo albo jest alternatywą rozłączną.
+Pójdziemy na lody albo do kina (przy założeniu, że wybieramy dokładnie jedną możliwość).
+Art. 7 § 1 k.k.: Przestępstwo jest zbrodnią *albo* występkiem.
+Art. 9 § 2 k.k. posługuje się zwrotem „przewidywał albo mógł przewidzieć”. Czy przewidywanie wyklucza możliwość przewidywania? Sam spójnik nie przesądza o rozłączności.
 
 | p | q | p \perp q |
-|---+---+-------|
-| 0 | 0 |     0 |
-| 0 | 1 |     1 |
-| 1 | 0 |     1 |
-| 1 | 1 |     0 |
+|---+---+---|
+| 0 | 0 | 0 |
+| 0 | 1 | 1 |
+| 1 | 0 | 1 |
+| 1 | 1 | 0 |
 
-**** Implikacja
-- Jeżeli pada deszcz to ulica jest mokra.
-- Jeżeli (Zakopane jest stolicą Polski) to (Arystoteles był pierwszym człowiekiem na księżycu).
+**** Dysjunkcja (NAND)
+p/q (p \uparrow q) — Fałszywa tylko wtedy, gdy oba argumenty są prawdziwe.
 
-| p | q | p \sup q |
-|---+---+-------|
-| 1 | 1 |     1 |
-| 0 | 0 |     1 |
-| 1 | 0 |     0 |
-| 0 | 1 |     1 |
-
-**** Równoważność
-
-Wtedy i tylko wtedy gdy pada deszcz to ulica jest mokra.
-
-| p | q | p\equiv{}q |
-|---+---+-----|
-| 1 | 1 |   1 |
-| 0 | 0 |   1 |
-| 1 | 0 |   0 |
-| 0 | 1 |   0 |
-
-**** Binegacja
-
-Ani nie pada deszcz ani nie pochodzę z Marsa.
-
-| p | q | p\downarrow{}q |
-|---+---+-----|
-| 0 | 0 |   1 |
-| 1 | 0 |   0 |
-| 0 | 1 |   0 |
-| 1 | 1 |   0 |
-
-**** Dysjunkcja
-
-Nieprawda, że Poznań jest stolicą polski i księżyc jest satelitą Ziemi.
+Nieprawda, że Poznań jest stolicą Polski i Księżyc jest satelitą Ziemi.
 
 | p | q | p/q |
-|---+---+-----|
-| 0 | 0 |   1 |
-| 1 | 0 |   1 |
-| 0 | 1 |   1 |
-| 1 | 1 |   0 |
+|---+---+---|
+| 0 | 0 | 1 |
+| 0 | 1 | 1 |
+| 1 | 0 | 1 |
+| 1 | 1 | 0 |
 
-*** Klasyczny rachunek zdań
-- ekstensjonalność — wartość logiczna zdania złożonego za pomocą funktorów KRZ zależy wyłącznie od wartości logicznej zdań składowych
-- dwuwartościowość — występują dwie wartości logiczne, prawda (1) i fałsz (0)
+**** Binegacja (NOR)
+p \downarrow q — Prawdziwa tylko wtedy, gdy oba argumenty są fałszywe.
 
-*** Podstawowe zasady myślenia
+Ani nie pada deszcz, ani nie pochodzę z Marsa.
 
-- /T1: \sim (p \cdot \sim{}p)/ : zasada sprzeczności
-- /T2: p \vee \sim{}p/ : zasada wyłączonego środka
-- /T3: p \equiv \sim ( \sim p )/ : zasada podwójnego zaprzeczenia
+| p | q | p \downarrow q |
+|---+---+---|
+| 0 | 0 | 1 |
+| 0 | 1 | 0 |
+| 1 | 0 | 0 |
+| 1 | 1 | 0 |
 
-Co to jest tautologia, kontrtautologia?
+**** Równoważność
+p \equiv q (p \leftrightarrow q) — Prawdziwa wtedy i tylko wtedy, gdy argumenty mają tę samą wartość logiczną.
 
-*** Definicja implikacji przy pomocy alternatywy i negacji
-p \sup q \equiv (\sim p) \vee q
+Liczba całkowita jest parzysta wtedy i tylko wtedy, gdy jest podzielna przez 2.
 
-*** Definicja implikacji przy pomocy koniunkcji i negacji
-p \sup q \equiv \sim ( p \cdot \sim q )
+| p | q | p \equiv q |
+|---+---+---|
+| 0 | 0 | 1 |
+| 0 | 1 | 0 |
+| 1 | 0 | 0 |
+| 1 | 1 | 1 |
 
-*** Zadanie
+**** Implikacja
+p \sup q (p \to q) — Fałszywa tylko wtedy, gdy poprzednik p jest prawdziwy, a następnik q fałszywy.
 
-Czy te zdania są prawdziwe?
+Jeżeli pada deszcz, to ulica jest mokra. Implikacja materialna nie stwierdza sama przez się związku przyczynowego.
 
- - Jeżeli Ateny są stolicą Polski to Uniwersytet Łódzki ma siedzibę w Berlinie.
- - Jeżeli Ateny są stolicą Polski to Robert Lewandowski jest piłkarzem.
- - Jeżeli Ateny są stolicą Polski to mam w kieszeni chusteczkę.
- - Jeżeli Warszawa jest stolicą Polski to Księżyc jest zrobiony z sera.
- - Jeżeli Warszawa jest stolicą Polski to Albert Einstein opracował teorię względności.
- - Nieprawda że (Warszawa jest stolicą Polski i nieprawda Einstein opracował teorię względności).
- - (Nieprawda że, Warszawa jest stolicą Polski) lub Einstein opracował teorię względności.
- - Ani Ateny są stolicą Polski ani UŁ ma siedzibę w Berlinie.
+| p | q | p \sup q |
+|---+---+---|
+| 0 | 0 | 1 |
+| 0 | 1 | 1 |
+| 1 | 0 | 0 |
+| 1 | 1 | 1 |
 
-*** Bezprawne samouwolnienie
-Art. 242. § 1. Kto uwalnia się sam, będąc pozbawionym wolności na podstawie orzeczenia sądu lub prawnego nakazu wydanego przez inny organ państwowy, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do lat 2. […] § 4. Jeżeli sprawca czynu określonego w § 1
 
-- działa w porozumieniu z innymi osobami,
-- używa przemocy lub
-- grozi jej użyciem
-- *albo* uszkadza miejsce zamknięcia,
+*** Implikacja a wynikanie
+Jeśli w każdym rozpatrywanym przypadku zachodzi p \sup q, to p jest warunkiem wystarczającym q, a q warunkiem koniecznym p. Nie oznacza to, że q jest jedynym skutkiem p ani że p jest jedyną przyczyną q.
 
-  podlega karze pozbawienia wolności do lat 3.
+- Implikacja materialna: zdanie złożone oceniane przy danym wartościowaniu.
+- Wynikanie logiczne: z przesłanek wynika wniosek, gdy nie istnieje wartościowanie, w którym wszystkie przesłanki są prawdziwe, a wniosek fałszywy.
+- Przyczynowość: zależność między zdarzeniami, której nie wyraża sama tabela prawdziwościowa.
+
+Czy te implikacje są prawdziwe w sensie materialnym?
+- Jeżeli Ateny są stolicą Polski, to UŁ ma siedzibę w Berlinie.
+- Jeżeli Ateny są stolicą Polski, to mam w kieszeni chusteczkę.
+- Jeżeli Warszawa jest stolicą Polski, to Księżyc jest zrobiony z sera.
+
+Rozwiązanie: 1, 1, 0. Fałszywy poprzednik wystarcza do prawdziwości implikacji materialnej; nie dowodzi jednak wynikania logicznego.
+
+Implikacja p \sup q jest logicznie równoważna transpozycji \sim{}q \sup \sim{}p, lecz nie implikacji odwrotnej q \sup p ani implikacji \sim{}p \sup \sim{}q.
+
+*** Budowa formuł i metoda zero-jedynkowa
+Zmienne p, q, r reprezentują zdania. Nawiasy określają argumenty funktorów. Funktor główny łączy największe części formuły; negacja obejmuje tylko swój argument. Wartościujemy od najgłębiej zagnieżdżonych części.
+
+Przykład: \sim{}(p \cdot q) \sup p. Funktor główny: implikacja.
+
+| p | q | p \cdot q | \sim{}(p \cdot q) | \sim{}(p \cdot q) \sup p |
+|---+---+---+---+---|
+| 0 | 0 | 0 | 1 | 0 |
+| 0 | 1 | 0 | 1 | 0 |
+| 1 | 0 | 0 | 1 | 1 |
+| 1 | 1 | 1 | 0 | 1 |
+
+*** Klasyfikacja formuł i prawa logiki
+- Tautologia: prawdziwa przy każdym wartościowaniu.
+- Kontrtautologia (sprzeczność): fałszywa przy każdym wartościowaniu.
+- Formuła kontyngentna: prawdziwa przy niektórych, fałszywa przy innych wartościowaniach (np. poprzedni przykład).
+- Formuła spełnialna: prawdziwa przy co najmniej jednym wartościowaniu.
+
+Podstawowe prawa:
+- \sim{}(p \cdot \sim{}p) — zasada niesprzeczności.
+- p \vee \sim{}p — zasada wyłączonego środka.
+- p \equiv \sim{}(\sim{}p) — podwójne zaprzeczenie.
+- \sim{}(p \cdot q) \equiv (\sim{}p \vee \sim{}q) — pierwsze prawo de Morgana.
+- \sim{}(p \vee q) \equiv (\sim{}p \cdot \sim{}q) — drugie prawo de Morgana.
+- (p \sup q) \equiv (\sim{}p \vee q) — definicja implikacji.
+- (p \sup q) \equiv \sim{}(p \cdot \sim{}q) — druga definicja implikacji.
+- \sim{}(p \sup q) \equiv (p \cdot \sim{}q) — negacja implikacji.
+
+Dwie formuły są logicznie równoważne, gdy mają takie same wartości przy każdym wartościowaniu. Ich połączenie funktorem równoważności jest wtedy tautologią.
+
+*** Zupełność funkcjonalna
+Zbiór funktorów jest funkcjonalnie zupełny, jeśli za ich pomocą można wyrazić każdą funkcję prawdziwościową o dodatniej liczbie argumentów. Wystarczy sam NAND albo sam NOR:
+- NAND: \sim{}p jest równoważne p/p; p \cdot q jest równoważne (p/q)/(p/q).
+- NOR: \sim{}p jest równoważne p \downarrow p; p \vee q jest równoważne (p \downarrow q) \downarrow (p \downarrow q).
+Obie operacje występują w elektronice cyfrowej jako bramki logiczne.
+
+*** Zastosowania prawnicze
+- Ustal argumenty zdaniowe, znaczenie spójników, zasięg negacji i możliwe nawiasowania.
+- Wymóg przedstawienia dokumentu jest warunkiem koniecznym przyznania uprawnienia, jeśli bez dokumentu uprawnienie nie może zostać przyznane. Nie musi być warunkiem wystarczającym.
+- KRZ modeluje strukturę przesłanek, lecz nie oddaje samodzielnie obowiązku, uprawnienia, kompetencji, wyjątków ani całego procesu wykładni prawa.
+
+**** Bezprawne samouwolnienie
+Art. 242 § 4 k.k. odsyła do czynu z § 1 i wymienia alternatywne okoliczności kwalifikujące: porozumienie z innymi osobami, przemoc, groźbę jej użycia albo uszkodzenie miejsca zamknięcia.
+
+Oznaczmy czyn z § 1 przez s, wymienione okoliczności kolejno przez p, q, r, t. Strukturę przesłanek § 4 można modelować jako s \cdot (p \vee q \vee r \vee t). Czy zachodzenie dwóch okoliczności wyłącza zastosowanie § 4? Nie — nie jest to alternatywa rozłączna.
+
+[[https://eli.gov.pl/eli/DU/2026/1342/ogl][Kodeks karny — tekst jednolity, Dz.U. 2026 poz. 1342]] (art. 7 § 1, art. 9 § 2, art. 242 § 4).
+
+**** Niejednoznaczność składniowa
+Hipotetyczna reguła: do egzaminu może przystąpić student, który zaliczył ćwiczenia i złożył pracę albo uzyskał zgodę dziekana.
+- p: zaliczenie ćwiczeń; q: złożenie pracy; r: zgoda dziekana.
+- A: (p \cdot q) \vee r.
+- B: p \cdot (q \vee r).
+Przy p=0, q=0, r=1, A jest prawdziwe, a B fałszywe. Jest to model przesłanek reguły, nie rzeczywista regulacja egzaminacyjna.
+
+*** Logika w informatyce
+W Pythonie wartości typu bool to True i False. Dla argumentów typu bool: not — negacja, and — koniunkcja, or — alternatywa nierozłączna, != — alternatywa rozłączna, == — równoważność. Implikację zapisujemy jako not p or q.
+Z3 to solver pozwalający automatycznie sprawdzać, czy formuła ma model (spełniające ją wartościowanie). Wynik sat oznacza istnienie modelu, unsat — jego brak. Do demonstracji potrzebny jest Python i pakiet z3-solver (instalowany w środowisku Pythona). Studenci nie muszą ich instalować.
+
+**** Operatory Pythona
+#+begin_src python :results output :exports both :eval never-export
+p, q = True, False
+print(not p, p and q, p or q, p != q, p == q)
+print(not p or q)
+#+end_src
+
+#+RESULTS:
+: False False True True False
+: False
+
+Wyniki kolejno odpowiadają wymienionym operatorom i implikacji.
+
+**** Generowanie tabeli prawdziwościowej
+#+begin_src python :results output :exports both :eval never-export
+from itertools import product
+for p, q in product((False, True), repeat=2):
+    print(int(p), int(q), int(not p or q))
+#+end_src
+
+#+RESULTS:
+: 0 0 1
+: 0 1 1
+: 1 0 0
+: 1 1 1
+
+Kolumny: p, q, implikacja.
+
+**** Spełnialność i sprzeczność
+#+begin_src python :results output :exports both :eval never-export
+from z3 import Bool, And, Not, Solver
+p = Bool("p")
+for formula in (p, And(p, Not(p))):
+    s = Solver()
+    s.add(formula)
+    print(s.check())
+#+end_src
+
+#+RESULTS:
+: sat
+: unsat
+
+Pierwsza formuła ma model, druga nie.
+
+**** Sprawdzenie tautologii
+#+begin_src python :results output :exports both :eval never-export
+from z3 import Bool, Or, Not, Solver
+p = Bool("p")
+s = Solver()
+s.add(Not(Or(p, Not(p))))
+print(s.check())
+#+end_src
+
+#+RESULTS:
+: unsat
+
+Negacja tautologii jest niespełnialna.
+
+**** Równoważność i transpozycja
+#+begin_src python :results output :exports both :eval never-export
+from z3 import Bools, Implies, Not, Solver
+p, q = Bools("p q")
+s = Solver()
+s.add(Implies(p, q) != Implies(Not(q), Not(p)))
+print(s.check())
+#+end_src
+
+#+RESULTS:
+: unsat
+
+Nie ma wartościowania, które różnicuje te formuły.
+
+**** Kontrprzykład dla implikacji odwrotnej
+#+begin_src python :results output :exports both :eval never-export
+from z3 import Bools, Implies, Not, And, Solver, sat
+p, q = Bools("p q")
+s = Solver()
+s.add(And(Implies(p, q), Not(Implies(q, p))))
+if s.check() == sat:
+    m = s.model()
+    print(m.eval(p), m.eval(q))
+#+end_src
+
+#+RESULTS:
+: False True
+
+Model pokazuje, że prawdziwość implikacji nie gwarantuje prawdziwości jej odwrotności.
+
+**** Porównanie interpretacji A i B
+#+begin_src python :results output :exports both :eval never-export
+from z3 import Bools, And, Or, Solver, sat
+p, q, r = Bools("p q r")
+a = Or(And(p, q), r)
+b = And(p, Or(q, r))
+s = Solver()
+s.add(a != b)
+if s.check() == sat:
+    m = s.model()
+    print(m.eval(p), m.eval(r))
+#+end_src
+
+#+RESULTS:
+: False True
+
+Każdy kontrprzykład wymaga p=0, r=1; q nie ma znaczenia.
+
+
+*** Zadania
+1. Sporządź tabelę formuły (p \vee q) \cdot \sim{}p. Czy jest tautologią?
+2. Czy \sim{}(p \vee q) i (\sim{}p \vee \sim{}q) są logicznie równoważne? Znajdź kontrprzykład.
+3. Wyraź negację implikacji za pomocą koniunkcji i negacji.
+4. Czy samo spełnienie jednej z okoliczności wymienionych w art. 242 § 4 k.k. wystarczy do zastosowania tego przepisu?
+
+Wybrane rozwiązania:
+- Zad. 1: dla 00, 01, 10, 11 kolejno 0, 1, 0, 0 — formuła kontyngentna.
+- Zad. 2: p=0, q=1 daje odpowiednio 0 i 1.
+- Zad. 4: nie, potrzebne jest także spełnienie przesłanek czynu z § 1.
 
 *** Gry oparte na KRZ
-- Turing Complete
-- https://nandgame.com/
+- [[https://store.steampowered.com/app/1444480/Turing_Complete/][Turing Complete]]
+- [[https://nandgame.com/][NAND Game]]
+Demonstracja: zbuduj negację i koniunkcję z bramek NAND.
+
+*** Zbiorcza tabela prawdziwościowa
+
+| p | q | \sim{}p | p \cdot q | p \vee q | p \perp q | p/q | p \downarrow q | p \equiv q | p \sup q |
+|---+---+---+---+---+---+---+---+---+---|
+| 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 1 |
+| 0 | 1 | 1 | 0 | 1 | 1 | 1 | 0 | 0 | 1 |
+| 1 | 0 | 0 | 0 | 1 | 1 | 1 | 0 | 0 | 0 |
+| 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 1 | 1 |
