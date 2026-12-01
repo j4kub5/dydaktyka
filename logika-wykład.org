@@ -9,6 +9,8 @@
 #+OPTIONS: H:6
 #+LATEX_HEADER: \setcounter{secnumdepth}{6}
 #+LATEX_HEADER: \setcounter{tocdepth}{6}
+#+LATEX_HEADER: \usepackage{geometry}
+#+LATEX_HEADER: \geometry{margin=1cm}
 #+LATEX_HEADER: \usepackage{titlesec}
 #+LATEX_HEADER: \titleformat{\paragraph}[hang]{\normalfont\normalsize\bfseries}{\theparagraph}{1em}{}
 #+LATEX_HEADER: \titleformat{\subparagraph}[hang]{\normalfont\normalsize\bfseries}{\thesubparagraph}{1em}{}
