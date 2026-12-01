@@ -19,3 +19,28 @@
 - W Pythonie p i q mają typ bool; w Z3 są formułami logicznymi (BoolRef). P jest formułą związaną z x przez kwantyfikator. Pythonowe all i any odpowiadają kwantyfikacji jedynie nad jawnie iterowanymi elementami (np. skończonej dziedziny).
 - Symbol \perp oznacza tutaj alternatywę rozłączną, lecz w innych konwencjach może oznaczać fałsz.
 - \(\models\) oznacza wynikanie semantyczne, \(\vdash\) — dowodliwość w danym systemie formalnym. Nie są to funktory prawdziwościowe. Z3 pozwala sprawdzać wynikanie w KRZ przez niespełnialność koniunkcji przesłanek i negacji wniosku.
+
+*Terminologia polsko-angielska funktorów prawdziwościowych*
+
+| Nazwa polska             | Nazwa angielska              |
+|--------------------------+------------------------------|
+| Negacja                  | Negation                     |
+| Koniunkcja               | Conjunction                  |
+| Alternatywa nierozłączna | Disjunction                  |
+| Alternatywa rozłączna    | Exclusive disjunction (XOR)  |
+| Dysjunkcja               | Sheffer stroke (NAND)        |
+| Binegacja                | Peirce's joint denial (NOR)  |
+| Równoważność             | Equivalence                  |
+| Implikacja               | Implication                  |
+
+Nazwy polskie według Z. Ziembińskiego, /Logika praktyczna/, rozdz. VII
+([[https://emp0pwn0storage0prod.blob.core.windows.net/kipwnaddons/4272.pdf][spis treści PWN]]).
+Binegacja stanowi uzupełnienie terminologii podręcznika (por.
+S. Lewandowski i in., /Logika dla prawników/, pod red. A. Malinowskiego).
+Nazwy angielskie według /Stanford Encyclopedia of Philosophy/:
+[[https://plato.stanford.edu/entries/lukasiewicz/polish-notation.html][Łukasiewicz's Parenthesis-Free or Polish Notation]],
+[[https://plato.stanford.edu/entries/disjunction/][Disjunction]] oraz
+[[https://plato.stanford.edu/archives/fall2023/entries/logic-combinatory/][Combinatory Logic]].
+
+Uwaga: angielskie /disjunction/ oznacza alternatywę nierozłączną,
+a nie dysjunkcję (NAND) w terminologii Ziembińskiego.
