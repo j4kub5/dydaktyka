@@ -1,0 +1,403 @@
+#+TITLE: Kod jako prawo – prawo jako kod
+#+SUBTITLE: Normatywność, architektura technologiczna i granice formalizacji prawa
+#+LANGUAGE: pl
+#+AUTHOR: Jakub J. Szczerbowski
+#+OPTIONS: num:nil toc:nil date:nil timestamp:nil tags:nil
+#+REVEAL_SLIDE_HEADER: Kod jako prawo – prawo jako kod
+#+REVEAL_SLIDE_FOOTER: —Jakub J. Szczerbowski🄯
+#+REVEAL_TITLE_SLIDE: <h2>%t</h2><h3>%s</h3><h4>dr hab. <b>%a</b>, prof. UŁ 🄯</h4><h4><b>Uniwersytet Łódzki</b><br />Wydział Prawa i Administracji</h4>
+#+REVEAL_THEME: white
+#+REVEAL_SINGLE_FILE: t
+#+REVEAL_EXTRA_ATTR: style="height: 100%; overflow-y: auto !important"
+#+REVEAL_HEAD_PREAMBLE: <style>
+#+REVEAL_HEAD_PREAMBLE: .slide-header { position: relative; font-size: 0.5em !important; opacity: 0.8; text-align: right; }
+#+REVEAL_HEAD_PREAMBLE: .slide-footer { position: fixed; bottom: 0px; right: 0px; font-size: 0.3em !important; opacity: 0.6; text-align: right; color: blue; }
+#+REVEAL_HEAD_PREAMBLE: .reveal h1, .reveal h2, .reveal h3, .reveal h4 { text-transform: none !important; }
+#+REVEAL_HEAD_PREAMBLE: .reveal p, .reveal li { text-align: justify !important; }
+#+REVEAL_HEAD_PREAMBLE: .reveal table { font-size: 0.68em; }
+#+REVEAL_HEAD_PREAMBLE: .reveal .source { font-size: 0.48em; }
+#+REVEAL_HEAD_PREAMBLE: </style>
+#+REVEAL_PLUGINS: (notes zoom)
+#+REVEAL_VERSION: 4
+
+# Scenariusz: 90 min (I 15, II 45, III 15, IV 15).
+# Proporcja II:III = 75:25. Slajd tytułowy wliczony w I.
+# Jedno nagłówkowe * = jeden slajd; bibliografia na końcu jako materiał do lektury.
+# Bloki NOTES są notatkami wykładowcy (ox-reveal). Brak osobnych demonstracji kodu.
+# Tabele dydaktyczne za wcześniejszym wykładem o MiCA i kryptoaktywach.
+
+* I. Prawo, kod i normatywność
+- /Code as Law/ – kod jako mechanizm regulacji zachowania.
+- /Law as Code/ – formalizacja prawa w postaci przetwarzalnej maszynowo.
+- /Law of Code/ – prawo jako regulator technologii.
+
+*Czy kod może pełnić funkcję prawa, nie będąc prawem?*
+
+#+BEGIN_NOTES
+I: 15 min łącznie z tytułem. Zarysować trzy perspektywy. Nie utożsamiać regulacji z obowiązywaniem prawa. Law of Code to robocza kategoria porządkująca, nie nazwa jednolitej doktryny.
+#+END_NOTES
+
+* Cztery mechanizmy regulacji według Lessiga [T01]
+| Mechanizm | Przykład |
+|-----------+----------|
+| Prawo | Zakaz parkowania |
+| Normy społeczne | Dezaprobata otoczenia |
+| Rynek | Opłata za parkowanie |
+| Architektura | Fizyczna bariera |
+
+Kod jest cyfrowym odpowiednikiem architektury.
+
+#+BEGIN_NOTES
+Cztery mechanizmy mogą działać jednocześnie i wzajemnie się wzmacniać. Prawo może np. nakazać zbudowanie bariery. Lessig, Code and Other Laws of Cyberspace (1999); Code Is Law (2000).
+#+END_NOTES
+
+* Nie wolno a nie można [T02]
+| Zakaz prawny | Ograniczenie techniczne |
+|--------------+------------------------|
+| Wjazd jest zabroniony | Wjazd blokuje bariera |
+| Naruszenie jest możliwe | W zwykłym trybie brak możliwości wykonania operacji |
+| Sankcja może nastąpić ex post | Ograniczenie działa ex ante |
+
+- Powinność nie jest tym samym co faktyczna możliwość działania.
+- Skuteczność ograniczenia nie przesądza o jego legitymizacji.
+
+#+BEGIN_NOTES
+Bariera może być nieskuteczna, a prawo może działać prewencyjnie; tabela przedstawia typy idealne. Zapytać, czy zablokowanie wjazdu karetce jest uzasadnione. Lessig; Yeung (2019).
+#+END_NOTES
+
+* Reguły prawne i reguły protokołu [T03]
+- Hart: reguły pierwotne i wtórne; wewnętrzny aspekt reguły.
+- Reguły regulatywne określają sposób postępowania.
+- Reguły konstytutywne współtworzą instytucję lub określają warunki zaistnienia czynności w jej obrębie.
+- Protokół określa m.in., co liczy się jako poprawna transakcja.
+
+#+BEGIN_NOTES
+Hart, Pojęcie prawa; rozróżnienie regulatywne/konstytutywne kojarzyć zwłaszcza z Searle'em, a nie przedstawiać jako tożsame z podziałem Harta. Reguła uznania jest praktyką społeczną urzędników, nie algorytmem konsensusu. Protokół i governance mogą stanowić analogię, ale nie dowód istnienia systemu prawnego.
+#+END_NOTES
+
+* II. Code as Law: geneza Bitcoina [B01]
+- Kryzys finansowy 2008 r. jako kontekst historyczny.
+- Satoshi Nakamoto: Bitcoin (2008); uruchomienie sieci (2009).
+- Płatności elektroniczne bez konieczności zaufania centralnemu pośrednikowi.
+- Problem podwójnego wydatkowania.
+
+#+BEGIN_NOTES
+II: 45 min. B01 5 min, B02 6 min, B03 8 min, B04 5 min, B05 8 min, B06 9 min, B08 4 min. Kryzys finansowy jest kontekstem, nie dowodem jedynej motywacji twórcy Bitcoina. Źródło: https://bitcoin.org/bitcoin.pdf
+#+END_NOTES
+
+* Czy można zastąpić pośrednika protokołem? [B01]
+- Podpisy cyfrowe: autoryzacja wydatkowania.
+- Rozproszona walidacja: sprawdzanie zgodności z regułami.
+- Konsensus: uzgadnianie historii księgi.
+- Zaufanie nie znika: zmieniają się jego przedmiot i rozkład.
+
+#+BEGIN_NOTES
+Odróżnić kryptografię, walidację, wybór historii i zarządzanie protokołem. Bitcoin nie eliminuje wszystkich pośredników w rzeczywistych zastosowaniach. Wright i De Filippi (2015).
+#+END_NOTES
+
+* Hash 1.0 [B02]
+| Litera | Wartość |
+|--------+---------|
+| U | 21 |
+| M | 13 |
+| O | 15 |
+| W | 23 |
+| A | 1 |
+|--------+---------|
+| HASH (suma) | 73 |
+
+Co się stanie, jeżeli zmienimy kolejność liter?
+
+#+BEGIN_NOTES
+Przykład z wcześniejszego wykładu. Funkcja dydaktyczna, nie kryptograficzna. Suma liter nie odróżnia anagramów; różne dane mogą dawać ten sam skrót (kolizja).
+#+END_NOTES
+
+* Hash 2.0 – ADAM i DAMA [B02]
+| ADAM | Pozycja | Wartość × pozycja |
+|------+---------+-------------------|
+| A | 1 | 1 |
+| D | 2 | 8 |
+| A | 3 | 3 |
+| M | 4 | 52 |
+|------+---------+-------------------|
+| HASH | | 64 |
+
+| DAMA | Pozycja | Wartość × pozycja |
+|------+---------+-------------------|
+| D | 1 | 4 |
+| A | 2 | 2 |
+| M | 3 | 39 |
+| A | 4 | 4 |
+|------+---------+-------------------|
+| HASH | | 49 |
+
+#+BEGIN_NOTES
+Przykłady z wcześniejszego wykładu; obie sumy sprawdzone. Ważenie pozycji rozróżnia akurat te słowa, ale nadal nie zapewnia odporności na kolizje ani odporności na odtworzenie danych. Przykład kolizji: AA i C (przy zmiennej długości) dają po 3. Podkreślić, że funkcja skrótu nie jest szyfrowaniem.
+#+END_NOTES
+
+* Prawidłowy blockchain [B03]
+| Cecha | Blok 1 | Blok 2 | Blok 3 |
+|-------+--------+--------+--------|
+| Dane | Adam → Ewa: 5 BTC | Ewa → Jan: 2 BTC | Jan → Adam: 1 BTC |
+| Poprzedni hash | 0000 | A1B2 | C3D4 |
+| Hash bloku | A1B2 | C3D4 | E5F6 |
+
+Każdy blok odwołuje się do skrótu poprzedniego bloku.
+
+#+BEGIN_NOTES
+Zachowany przykład z wcześniejszego wykładu. Hashe są fikcyjnymi etykietami, a księga uproszczeniem: pomija transakcję coinbase, strukturę UTXO, podpisy, inne dane nagłówka i proof of work. Nie jest to rzeczywisty blok genesis Bitcoina.
+#+END_NOTES
+
+* Próba fałszerstwa [B03]
+| Cecha | Blok 1 zmieniony | Blok 2 oryginalny | Blok 3 oryginalny |
+|-------+------------------+-------------------+-------------------|
+| Dane | Adam → Ewa: 0 BTC | Ewa → Jan: 2 BTC | Jan → Adam: 1 BTC |
+| Poprzedni hash | 0000 | A1B2 | C3D4 |
+| Hash bloku | A9B0 | C3D4 | E5F6 |
+
+Blok 2 odwołuje się do innego skrótu niż skrót zmienionego bloku 1.
+
+#+BEGIN_NOTES
+W poprzednim wykładzie nowy hash oznaczono X9Z0; tutaj użyto etykiety A9B0, żeby nie sugerować niedozwolonych znaków zapisu szesnastkowego. Warto zapytać: czy wystarczy przeliczyć wszystkie późniejsze hashe?
+#+END_NOTES
+
+* Dlaczego nie wystarczy przeliczyć hashy? [B03]
+- Można obliczyć nowe skróty zmienionych danych i kolejnych bloków.
+- To nie zapewnia poprawności transakcji ani akceptacji historii przez inne węzły.
+- W Bitcoinie trzeba spełnić reguły walidacji i mechanizmu proof of work.
+- Węzły wybierają spośród ważnych łańcuchów historię o największej skumulowanej pracy.
+
+#+BEGIN_NOTES
+Rozróżnić zmianę lokalnej kopii od reorganizacji przyjętej historii. Nawet większa moc obliczeniowa nie pozwala wymusić na poprawnie walidujących węzłach akceptacji transakcji sprzecznej z regułami. Reorganizacje są możliwe; niezmienność jest warunkowa, a nie absolutna.
+#+END_NOTES
+
+* Protokół jako architektura regulacyjna [B03]
+| Sytuacja | Następstwo |
+|----------+------------|
+| Naruszenie normy prawnej | Możliwa sankcja lub inna konsekwencja prawna |
+| Operacja sprzeczna z regułami walidacji | Odrzucenie przez prawidłowo działający węzeł |
+| Zmiana reguł protokołu | Możliwa zmiana systemu lub jego rozdzielenie |
+
+*Czy reguły protokołu tworzą odrębny porządek normatywny?*
+
+#+BEGIN_NOTES
+Wprowadzić lex cryptographia jako koncepcję doktrynalną (Wright i De Filippi, 2015), a nie bezsporną kwalifikację prawną. Nie mylić technicznej ważności transakcji z jej prawną ważnością.
+#+END_NOTES
+
+* Automat z napojami [B04]
+- Wybór produktu.
+- Wprowadzenie wymaganej kwoty.
+- Wydanie produktu po spełnieniu warunków.
+- Reguła wykonania wpisana w architekturę urządzenia.
+
+Co się stanie, gdy automat wyda towar, mimo że umowa jest nieważna?
+
+#+BEGIN_NOTES
+Zachować znaną analogię Szabo. Dodatkowe przypadki: nieprawidłowa cena, wadliwy towar, pomyłka przy płatności. Od działania urządzenia odróżnić skutki cywilnoprawne i roszczenia. Nie przesądzać, że każda czynność małoletniego jest nieważna.
+#+END_NOTES
+
+* Smart contract: program czy umowa? [B05]
+- Nick Szabo: koncepcja wcześniejsza niż blockchain (1997).
+- W blockchainie: program zmieniający stan systemu według określonych reguł.
+- Umowa w znaczeniu prawnym może być powiązana z programem.
+- Nie każdy smart contract jest umową i nie każda umowa jest smart contractem.
+
+#+BEGIN_NOTES
+Samowykonalność jest skrótem: wykonanie następuje po wywołaniu programu i spełnieniu warunków; nie oznacza samoczynnego uruchamiania wszystkich operacji. Szabo (1997); Szczerbowski (2017); Governatori et al. (2018).
+#+END_NOTES
+
+* Wyrocznie (oracles) [B05]
+| Element | Funkcja |
+|---------+---------|
+| Świat zewnętrzny | Dostawa towaru |
+| Wyrocznia | Przekazuje informację o dostawie |
+| Smart contract | Zwalnia środki zgodnie z regułą |
+
+- Czy informacja jest prawdziwa?
+- Kto odpowiada za jej błędność?
+- Czy wypłata jest prawnie należna?
+
+#+BEGIN_NOTES
+Przykład hipotetyczny. Blockchain nie ustala sam faktu doręczenia; program operuje na dostarczonych danych. Źródła danych mogą być scentralizowane lub rozproszone; decentralizacja nie przesądza o ich prawdziwości.
+#+END_NOTES
+
+* Samowykonalność i granice egzekwowania [B05]
+- Techniczne wykonanie świadczenia ≠ jego prawna należność.
+- Nieważność umowy nie musi zatrzymać wykonania programu.
+- Roszczenia restytucyjne mogą nadal istnieć.
+- Możliwość technicznej korekty zależy od konstrukcji systemu.
+
+#+BEGIN_NOTES
+Przykład: błędna wypłata na podstawie wadliwego sygnału wyroczni. Rozważyć na gruncie prawa cywilnego roszczenie o zwrot świadczenia, bez przesądzania wyniku konkretnej sprawy. Levy (2017); Governatori et al. (2018).
+#+END_NOTES
+
+* The DAO – organizacja oparta na kodzie [B06]
+- The DAO: projekt na Ethereum w 2016 r.
+- Reguły zarządzania środkami i decyzjami zapisane w smart contracts.
+- Wykorzystanie podatności programu.
+- Konflikt między wynikiem wykonania kodu a celem organizacji.
+
+#+BEGIN_NOTES
+Nie utożsamiać konkretnego The DAO z wszystkimi DAO. DuPont, Experiments in Algorithmic Governance, w Bitcoin and Beyond; Ethereum Foundation, Hard Fork Completed (20 lipca 2016).
+#+END_NOTES
+
+* Hard fork: kto ma ostatnie słowo? [B06]
+- 20 lipca 2016 r.: zmiana reguł Ethereum umożliwiająca odzyskanie środków.
+- Część uczestników kontynuuje łańcuch bez tej zmiany: Ethereum Classic.
+- Kod może zostać zmieniony, gdy uczestnicy przyjmą inne reguły.
+
+*Co jest ważniejsze: niezmienność reguły czy cel, któremu miała służyć?*
+
+#+BEGIN_NOTES
+Hard fork wprowadził szczególną zmianę stanu, nie po prostu usunięcie całej przeszłości. Nie przedstawiać decyzji jako jednomyślnej ani jako wyroku sądu. Źródło: https://blog.ethereum.org/en/2016/07/20/hard-fork-completed
+#+END_NOTES
+
+* Law of Code – prawo regulujące kod [B08]
+- MiCA: rozporządzenie (UE) 2023/1114 w sprawie rynków kryptoaktywów.
+- Reguluje m.in. ofertę, dopuszczanie do obrotu i świadczenie usług w zakresie kryptoaktywów.
+- Ochrona uczestników rynku i integralność rynku.
+- Technologiczna autonomia nie oznacza automatycznie wyłączenia prawa.
+
+#+BEGIN_NOTES
+Nawiązać do wcześniejszego wykładu o MiCA, bez przenoszenia jego klasyfikacji tokenów ani opisu aktualnej sytuacji legislacyjnej Polski. MiCA ma określony zakres podmiotowy i przedmiotowy oraz wyłączenia; nie jest generalną ustawą o kodzie. Źródło: https://eur-lex.europa.eu/eli/reg/2023/1114/oj?locale=pl
+#+END_NOTES
+
+* III. Law as Code – historia formalizacji prawa [L01]
+- Informatyka prawnicza i systemy ekspertowe.
+- Sergot et al. (1986): /The British Nationality Act as a Logic Program/.
+- Formalna reprezentacja przepisów dotyczących obywatelstwa.
+- Wnioskowanie na podstawie modelu prawa i danych o faktach.
+
+#+BEGIN_NOTES
+III: 15 min. L01 3 min, L02 4 min, L04 5 min, L06 3 min. Praca z 1986 r. dotyczyła British Nationality Act 1981. Nie twierdzić, że program zastąpił ustawę lub organy stosujące prawo.
+#+END_NOTES
+
+* Prawo jako system reguł logicznych [L02]
+Hipotetyczny przepis:
+
+Świadczenie przysługuje pełnoletniej osobie, której dochód nie przekracza 3000 zł, chyba że przebywa ona w instytucji zapewniającej całodobowe utrzymanie.
+
+- A – pełnoletność; D – kryterium dochodowe.
+- I – przesłanka wyłączająca; S – uprawnienie do świadczenia.
+
+A ∧ D ∧ ¬I → S
+
+#+BEGIN_NOTES
+To uproszczona formalizacja kierunku reguły, nie opis obowiązującego przepisu. Implikacja nie pozwala automatycznie wywieść braku uprawnienia z braku przesłanki (inne podstawy prawne mogą istnieć). Pojęcia A, D i I wymagają interpretacji. Dla zamkniętego modelu jedynej podstawy można przyjąć równoważność; to dodatkowe założenie modelu. Nie utożsamiać implikacji materialnej z normą deontyczną.
+#+END_NOTES
+
+* L4 – język programowania prawa [L04]
+- Język dziedzinowy (DSL) do formalnej reprezentacji reguł.
+- Obowiązki, uprawnienia, terminy i warunki.
+- Modelowanie przebiegu wykonania umowy.
+- Analiza formalnych własności modelu.
+
+Przykład pojęciowy: dłużnik ma zapłacić w terminie 30 dni. Co następuje po upływie terminu?
+
+#+BEGIN_NOTES
+Watt, Goodenough i Wong (2023), DOI 10.3233/FAIA230954: operacyjna semantyka norm, stany, przejścia i czas. Przykład jest opisem naturalnym, nie składnią L4. Nie planujemy uruchamiania programu. Weryfikacja modelu nie dowodzi jego zgodności z prawem.
+#+END_NOTES
+
+* Rules as Code [L06]
+- Tekst prawny zrozumiały dla człowieka.
+- Formalna reprezentacja przetwarzalna maszynowo.
+- Możliwość współtworzenia obu reprezentacji podczas legislacji.
+- Przykładowe zastosowania: świadczenia, podatki, administracja.
+
+Która reprezentacja ma rozstrzygać w razie rozbieżności?
+
+#+BEGIN_NOTES
+Mohun i Roberts (OECD, 2020); Kennedy (2024). Rules as Code nie jest synonimem publikacji ustawy w PDF ani wyłącznie automatyzacją decyzji. Oficjalny status reprezentacji maszynowej zależy od porządku prawnego; nie zakładać jej pierwszeństwa.
+#+END_NOTES
+
+* IV. Otwarta tekstowość prawa [K01]
+- Nieostrość pojęć i nieprzewidziane przypadki.
+- Klauzule generalne: dobra wiara, słuszność, uzasadniony interes.
+- Konieczność interpretacji faktów i norm.
+
+Czy można zaprogramować wszystkie przyszłe przypadki?
+
+#+BEGIN_NOTES
+IV: 15 min; ok. 2 min na K01–K05, 5 min na K06 i dyskusję. Hart: otwarta tekstowość; nie sprowadzać jej wyłącznie do wieloznaczności. Można formalizować elementy standardu, ale nie jest to dowód kompletności.
+#+END_NOTES
+
+* Zalety nieautomatyzowania prawa [K02]
+- Strony nie zawsze chcą egzekwować każde uprawnienie.
+- Celowa niedookreśloność pozwala dostosować umowę do okoliczności.
+- Słuszność i indywidualizacja rozstrzygnięcia.
+- Koszt sztywności automatycznego wykonania.
+
+#+BEGIN_NOTES
+Levy (2017) analizuje społeczne funkcje niedookreślonych postanowień oraz świadome nieegzekwowanie. Przykład: wierzyciel pozwala dłużnikowi zapłacić później, aby zachować współpracę. Automatyzacja może przewidywać mechanizm odstępstw, ale ktoś musi określić jego granice.
+#+END_NOTES
+
+* Programista jako interpretator prawa [K03]
+- Tekst prawny → wykładnia → model → implementacja → wynik.
+- Decyzje interpretacyjne zapadają już przy tworzeniu modelu.
+- Poprawność programu względem modelu nie gwarantuje prawnej poprawności modelu.
+
+Czy decyzja projektowa może faktycznie zmieniać zakres uprawnień?
+
+#+BEGIN_NOTES
+Nie przypisywać samodzielnie programiście formalnej kompetencji prawotwórczej. Wskazać odpowiedzialność instytucji zlecającej, rolę prawników i projektantów; odróżnić formalny autorytet od faktycznego wpływu.
+#+END_NOTES
+
+* Praworządność i kontrola sądowa [K04]
+- Dostępność i zrozumiałość reguł.
+- Możliwość ustalenia podstawy rozstrzygnięcia.
+- Skuteczna kontrola i zakwestionowanie błędnego wyniku.
+- Możliwość korekty oraz ochrony praw jednostki.
+
+#+BEGIN_NOTES
+Kennedy (2024): kontrola sądowa administracji przez oprogramowanie, nieprawidłowa translacja i ryzyko usztywnienia reguł. Diver (2021): legitymizacja projektowania kodu. Sam dostęp do źródła programu nie gwarantuje zrozumiałości ani skuteczności środka prawnego.
+#+END_NOTES
+
+* Odpowiedzialność za błędy kodu [K05]
+| Poziom | Przykład błędu |
+|--------+----------------|
+| Prawodawca | Niespójna regulacja |
+| Interpretacja i model | Pominięcie wyjątku |
+| Implementacja | Błąd w warunku |
+| Dane i eksploatacja | Nieprawidłowy stan faktyczny |
+
+Kto powinien ponosić odpowiedzialność za wadliwy wynik?
+
+#+BEGIN_NOTES
+Tabela identyfikuje źródła ryzyka, nie przesądza o podmiocie odpowiedzialnym prawnie. Odpowiedzialność zależy od podstawy prawnej, kompetencji, relacji zobowiązaniowej, przesłanek i związku przyczynowego.
+#+END_NOTES
+
+* Czy kod może zastąpić prawo? [K06]
+- Kod może regulować zachowanie, nie będąc prawem.
+- Formalizacja prawa nie oznacza eliminacji wykładni.
+- Automatyczne wykonanie nie gwarantuje zgodności z prawem.
+- Automatyzacja może przesunąć władzę na etap projektowania systemu.
+
+*Czy chcielibyśmy, żeby wszystkie normy prawne były technicznie niemożliwe do naruszenia?*
+
+#+BEGIN_NOTES
+Dyskusja końcowa: zestawić automat, Bitcoin, The DAO i hipotetyczne świadczenie. Zapytać, gdzie powinien istnieć margines decyzji człowieka oraz mechanizm zmiany reguły.
+#+END_NOTES
+
+* Literatura – teoria prawa i Code as Law
+#+ATTR_HTML: :class source
+- H.L.A. Hart, /Pojęcie prawa/, 1998.
+- L. Lessig, [[https://www.harvardmagazine.com/2000/01/code-is-law-html][Code Is Law]], 2000.
+- N. Szabo, [[https://doi.org/10.5210/fm.v2i9.548][Formalizing and Securing Relationships on Public Networks]], 1997.
+- A. Wright, P. De Filippi, [[https://ssrn.com/abstract=2580664][Decentralized Blockchain Technology and the Rise of Lex Cryptographia]], 2015.
+- K.E.C. Levy, [[https://doi.org/10.17351/ests2017.107][Book-Smart, Not Street-Smart]], 2017.
+- Q. DuPont, /Experiments in Algorithmic Governance/, w: /Bitcoin and Beyond/, red. M. Campbell-Verduyn.
+- K. Yeung, [[https://doi.org/10.1111/1468-2230.12399][Regulation by Blockchain]], 2019.
+- J.J. Szczerbowski, /Lex cryptographia/, 2018.
+
+* Literatura – Law as Code i praworządność
+#+ATTR_HTML: :class source
+- M.J. Sergot et al., [[https://doi.org/10.1145/5689.5920][The British Nationality Act as a Logic Program]], 1986.
+- G. Governatori et al., [[https://doi.org/10.1007/s10506-018-9223-3][On Legal Contracts, Imperative and Declarative Smart Contracts, and Blockchain Systems]], 2018.
+- S.J. Watt, O. Goodenough, M.W. Wong, [[https://doi.org/10.3233/FAIA230954][Deontics and Time in Contracts: An Executable Semantics for the L4 DSL]], 2023.
+- J. Mohun, A. Roberts, [[https://doi.org/10.1787/3afe6ba5-en][Cracking the Code]], 2020.
+- L. Diver, [[https://doi.org/10.1080/17579961.2021.1977217][Digisprudence: The Design of Legitimate Code]], 2021.
+- R. Kennedy, [[https://doi.org/10.1080/17579961.2024.2313801][Rules as Code and the Rule of Law]], 2024.
+
+* Dziękuję!
+Znajdziecie mnie na:
+https://www.uni.lodz.pl/pracownicy/jakub-szczerbowski
