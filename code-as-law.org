@@ -123,11 +123,13 @@ Obie sumy sprawdzone. Ważenie pozycji rozróżnia akurat te słowa, ale nadal n
 
 ** Blockchain jako architektura regulacyjna
 *** Prawidłowy blockchain
-| Cecha          | Blok 1            | Blok 2           | Blok 3            |
-|----------------+-------------------+------------------+-------------------|
-| Dane           | Adam → Ewa: 5 BTC | Ewa → Jan: 2 BTC | Jan → Adam: 1 BTC |
-| Poprzedni hash | 0000              | A1B2             | C3D4              |
-| Hash bloku     | A1B2              | C3D4             | E5F6              |
+| Cecha          | Blok 1            | Blok 2            | Blok 3            |
+|----------------+-------------------+-------------------+-------------------|
+| Transakcja 1   | Adam → Ewa: 5 BTC | Ewa → Jan: 2 BTC  | Jan → Adam: 1 BTC |
+| Transakcja 2   | Jan → Ola: 3 BTC  | Ola → Adam: 1 BTC | Ewa → Ola: 2 BTC  |
+| Transakcja 3   | Ola → Jan: 1 BTC  | Adam → Ola: 2 BTC | Ola → Ewa: 1 BTC  |
+| Poprzedni hash | 0000              | A1B2              | C3D4              |
+| Hash bloku     | A1B2              | C3D4              | E5F6              |
 
 Każdy blok odwołuje się do skrótu poprzedniego bloku.
 
@@ -138,7 +140,9 @@ Hashe są fikcyjnymi etykietami, a księga uproszczeniem: pomija transakcję coi
 *** Próba fałszerstwa
 | Cecha          | Blok 1 zmieniony  | Blok 2 oryginalny | Blok 3 oryginalny |
 |----------------+-------------------+-------------------+-------------------|
-| Dane           | Adam → Ewa: 0 BTC | Ewa → Jan: 2 BTC  | Jan → Adam: 1 BTC |
+| Transakcja 1   | Adam → Ewa: 0 BTC | Ewa → Jan: 2 BTC  | Jan → Adam: 1 BTC |
+| Transakcja 2   | Jan → Ola: 3 BTC  | Ola → Adam: 1 BTC | Ewa → Ola: 2 BTC  |
+| Transakcja 3   | Ola → Jan: 1 BTC  | Adam → Ola: 2 BTC | Ola → Ewa: 1 BTC  |
 | Poprzedni hash | 0000              | A1B2              | C3D4              |
 | Hash bloku     | A9B0              | C3D4              | E5F6              |
 
