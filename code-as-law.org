@@ -22,12 +22,12 @@ I: 15 min łącznie z tytułem. Zarysować trzy perspektywy. Nie utożsamiać re
 :END:
 
 ** Cztery mechanizmy regulacji według Lessiga
-| Mechanizm | Przykład |
-|-----------+----------|
-| Prawo | Zakaz parkowania |
+| Mechanizm       | Przykład              |
+|-----------------+-----------------------|
+| Prawo           | Zakaz parkowania      |
 | Normy społeczne | Dezaprobata otoczenia |
-| Rynek | Opłata za parkowanie |
-| Architektura | Fizyczna bariera |
+| Rynek           | Opłata za parkowanie  |
+| Architektura    | Fizyczna bariera      |
 
 Kod jest cyfrowym odpowiednikiem architektury.
 
@@ -36,11 +36,11 @@ Cztery mechanizmy mogą działać jednocześnie i wzajemnie się wzmacniać. Pra
 :END:
 
 ** Nie wolno a nie można
-| Zakaz prawny | Ograniczenie techniczne |
-|--------------+------------------------|
-| Wjazd jest zabroniony | Wjazd blokuje bariera |
-| Naruszenie jest możliwe | W zwykłym trybie brak możliwości wykonania operacji |
-| Sankcja może nastąpić ex post | Ograniczenie działa ex ante |
+| Zakaz prawny                  | Ograniczenie techniczne                             |
+|-------------------------------+-----------------------------------------------------|
+| Wjazd jest zabroniony         | Wjazd blokuje bariera                               |
+| Naruszenie jest możliwe       | W zwykłym trybie brak możliwości wykonania operacji |
+| Sankcja może nastąpić ex post | Ograniczenie działa ex ante                         |
 
 - Powinność nie jest tym samym co faktyczna możliwość działania.
 - Skuteczność ograniczenia nie przesądza o jego legitymizacji.
@@ -82,15 +82,15 @@ Odróżnić kryptografię, walidację, wybór historii i zarządzanie protokołe
 
 ** Funkcje skrótu
 *** Hash 1.0
-| Litera | Wartość |
-|--------+---------|
-| U | 21 |
-| M | 13 |
-| O | 15 |
-| W | 23 |
-| A | 1 |
-|--------+---------|
-| HASH (suma) | 73 |
+| Litera      | Wartość |
+|-------------+---------|
+| U           |      21 |
+| M           |      13 |
+| O           |      15 |
+| W           |      23 |
+| A           |       1 |
+|-------------+---------|
+| HASH (suma) |      73 |
 
 Co się stanie, jeżeli zmienimy kolejność liter?
 
@@ -101,21 +101,21 @@ Funkcja dydaktyczna, nie kryptograficzna. Suma liter nie odróżnia anagramów; 
 *** Hash 2.0 – ADAM i DAMA
 | ADAM | Pozycja | Wartość × pozycja |
 |------+---------+-------------------|
-| A | 1 | 1 |
-| D | 2 | 8 |
-| A | 3 | 3 |
-| M | 4 | 52 |
+| A    |       1 |                 1 |
+| D    |       2 |                 8 |
+| A    |       3 |                 3 |
+| M    |       4 |                52 |
 |------+---------+-------------------|
-| HASH | | 64 |
+| HASH |         |                64 |
 
 | DAMA | Pozycja | Wartość × pozycja |
 |------+---------+-------------------|
-| D | 1 | 4 |
-| A | 2 | 2 |
-| M | 3 | 39 |
-| A | 4 | 4 |
+| D    |       1 |                 4 |
+| A    |       2 |                 2 |
+| M    |       3 |                39 |
+| A    |       4 |                 4 |
 |------+---------+-------------------|
-| HASH | | 49 |
+| HASH |         |                49 |
 
 :NOTES:
 Obie sumy sprawdzone. Ważenie pozycji rozróżnia akurat te słowa, ale nadal nie zapewnia odporności na kolizje ani odporności na odtworzenie danych. Przykład kolizji: AA i C (przy zmiennej długości) dają po 3. Podkreślić, że funkcja skrótu nie jest szyfrowaniem.
@@ -123,11 +123,11 @@ Obie sumy sprawdzone. Ważenie pozycji rozróżnia akurat te słowa, ale nadal n
 
 ** Blockchain jako architektura regulacyjna
 *** Prawidłowy blockchain
-| Cecha | Blok 1 | Blok 2 | Blok 3 |
-|-------+--------+--------+--------|
-| Dane | Adam → Ewa: 5 BTC | Ewa → Jan: 2 BTC | Jan → Adam: 1 BTC |
-| Poprzedni hash | 0000 | A1B2 | C3D4 |
-| Hash bloku | A1B2 | C3D4 | E5F6 |
+| Cecha          | Blok 1            | Blok 2           | Blok 3            |
+|----------------+-------------------+------------------+-------------------|
+| Dane           | Adam → Ewa: 5 BTC | Ewa → Jan: 2 BTC | Jan → Adam: 1 BTC |
+| Poprzedni hash | 0000              | A1B2             | C3D4              |
+| Hash bloku     | A1B2              | C3D4             | E5F6              |
 
 Każdy blok odwołuje się do skrótu poprzedniego bloku.
 
@@ -136,11 +136,11 @@ Hashe są fikcyjnymi etykietami, a księga uproszczeniem: pomija transakcję coi
 :END:
 
 *** Próba fałszerstwa
-| Cecha | Blok 1 zmieniony | Blok 2 oryginalny | Blok 3 oryginalny |
-|-------+------------------+-------------------+-------------------|
-| Dane | Adam → Ewa: 0 BTC | Ewa → Jan: 2 BTC | Jan → Adam: 1 BTC |
-| Poprzedni hash | 0000 | A1B2 | C3D4 |
-| Hash bloku | A9B0 | C3D4 | E5F6 |
+| Cecha          | Blok 1 zmieniony  | Blok 2 oryginalny | Blok 3 oryginalny |
+|----------------+-------------------+-------------------+-------------------|
+| Dane           | Adam → Ewa: 0 BTC | Ewa → Jan: 2 BTC  | Jan → Adam: 1 BTC |
+| Poprzedni hash | 0000              | A1B2              | C3D4              |
+| Hash bloku     | A9B0              | C3D4              | E5F6              |
 
 Blok 2 odwołuje się do innego skrótu niż skrót zmienionego bloku 1.
 
@@ -159,11 +159,11 @@ Rozróżnić zmianę lokalnej kopii od reorganizacji przyjętej historii. Nawet 
 :END:
 
 *** Protokół jako architektura regulacyjna
-| Sytuacja | Następstwo |
-|----------+------------|
-| Naruszenie normy prawnej | Możliwa sankcja lub inna konsekwencja prawna |
+| Sytuacja                                | Następstwo                                   |
+|-----------------------------------------+----------------------------------------------|
+| Naruszenie normy prawnej                | Możliwa sankcja lub inna konsekwencja prawna |
 | Operacja sprzeczna z regułami walidacji | Odrzucenie przez prawidłowo działający węzeł |
-| Zmiana reguł protokołu | Możliwa zmiana systemu lub jego rozdzielenie |
+| Zmiana reguł protokołu                  | Możliwa zmiana systemu lub jego rozdzielenie |
 
 *Czy reguły protokołu tworzą odrębny porządek normatywny?*
 
@@ -195,11 +195,11 @@ Samowykonalność jest skrótem: wykonanie następuje po wywołaniu programu i s
 :END:
 
 *** Wyrocznie (oracles)
-| Element | Funkcja |
-|---------+---------|
-| Świat zewnętrzny | Dostawa towaru |
-| Wyrocznia | Przekazuje informację o dostawie |
-| Smart contract | Zwalnia środki zgodnie z regułą |
+| Element          | Funkcja                          |
+|------------------+----------------------------------|
+| Świat zewnętrzny | Dostawa towaru                   |
+| Wyrocznia        | Przekazuje informację o dostawie |
+| Smart contract   | Zwalnia środki zgodnie z regułą  |
 
 - Czy informacja jest prawdziwa?
 - Kto odpowiada za jej błędność?
@@ -344,12 +344,12 @@ Kennedy (2024): kontrola sądowa administracji przez oprogramowanie, nieprawidł
 :END:
 
 ** Odpowiedzialność za błędy kodu
-| Poziom | Przykład błędu |
-|--------+----------------|
-| Prawodawca | Niespójna regulacja |
-| Interpretacja i model | Pominięcie wyjątku |
-| Implementacja | Błąd w warunku |
-| Dane i eksploatacja | Nieprawidłowy stan faktyczny |
+| Poziom                | Przykład błędu               |
+|-----------------------+------------------------------|
+| Prawodawca            | Niespójna regulacja          |
+| Interpretacja i model | Pominięcie wyjątku           |
+| Implementacja         | Błąd w warunku               |
+| Dane i eksploatacja   | Nieprawidłowy stan faktyczny |
 
 Kto powinien ponosić odpowiedzialność za wadliwy wynik?
 
