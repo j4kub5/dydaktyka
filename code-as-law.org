@@ -8,7 +8,7 @@
 # Proporcja II:III = 75:25. Wprowadzenie wliczone w I.
 # Hierarchia nagłówków: części wykładu, zagadnienia i podzagadnienia; bibliografia na końcu jako materiał do lektury.
 # Szuflady :NOTES: zawierają notatki wykładowcy. Brak osobnych demonstracji kodu.
-# Tabele dydaktyczne za wcześniejszym wykładem o MiCA i kryptoaktywach.
+# Przykłady i tabele mają charakter samodzielnych ilustracji dydaktycznych.
 
 * I. Prawo, kod i normatywność
 - /Code as Law/ – kod jako mechanizm regulacji zachowania.
@@ -95,7 +95,7 @@ Odróżnić kryptografię, walidację, wybór historii i zarządzanie protokołe
 Co się stanie, jeżeli zmienimy kolejność liter?
 
 :NOTES:
-Przykład z wcześniejszego wykładu. Funkcja dydaktyczna, nie kryptograficzna. Suma liter nie odróżnia anagramów; różne dane mogą dawać ten sam skrót (kolizja).
+Funkcja dydaktyczna, nie kryptograficzna. Suma liter nie odróżnia anagramów; różne dane mogą dawać ten sam skrót (kolizja).
 :END:
 
 *** Hash 2.0 – ADAM i DAMA [B02]
@@ -118,7 +118,7 @@ Przykład z wcześniejszego wykładu. Funkcja dydaktyczna, nie kryptograficzna. 
 | HASH | | 49 |
 
 :NOTES:
-Przykłady z wcześniejszego wykładu; obie sumy sprawdzone. Ważenie pozycji rozróżnia akurat te słowa, ale nadal nie zapewnia odporności na kolizje ani odporności na odtworzenie danych. Przykład kolizji: AA i C (przy zmiennej długości) dają po 3. Podkreślić, że funkcja skrótu nie jest szyfrowaniem.
+Obie sumy sprawdzone. Ważenie pozycji rozróżnia akurat te słowa, ale nadal nie zapewnia odporności na kolizje ani odporności na odtworzenie danych. Przykład kolizji: AA i C (przy zmiennej długości) dają po 3. Podkreślić, że funkcja skrótu nie jest szyfrowaniem.
 :END:
 
 ** Blockchain jako architektura regulacyjna
@@ -132,7 +132,7 @@ Przykłady z wcześniejszego wykładu; obie sumy sprawdzone. Ważenie pozycji ro
 Każdy blok odwołuje się do skrótu poprzedniego bloku.
 
 :NOTES:
-Zachowany przykład z wcześniejszego wykładu. Hashe są fikcyjnymi etykietami, a księga uproszczeniem: pomija transakcję coinbase, strukturę UTXO, podpisy, inne dane nagłówka i proof of work. Nie jest to rzeczywisty blok genesis Bitcoina.
+Hashe są fikcyjnymi etykietami, a księga uproszczeniem: pomija transakcję coinbase, strukturę UTXO, podpisy, inne dane nagłówka i proof of work. Nie jest to rzeczywisty blok genesis Bitcoina.
 :END:
 
 *** Próba fałszerstwa [B03]
@@ -145,7 +145,7 @@ Zachowany przykład z wcześniejszego wykładu. Hashe są fikcyjnymi etykietami,
 Blok 2 odwołuje się do innego skrótu niż skrót zmienionego bloku 1.
 
 :NOTES:
-W poprzednim wykładzie nowy hash oznaczono X9Z0; tutaj użyto etykiety A9B0, żeby nie sugerować niedozwolonych znaków zapisu szesnastkowego. Warto zapytać: czy wystarczy przeliczyć wszystkie późniejsze hashe?
+A9B0 to przykładowa etykieta skrótu zmodyfikowanego bloku, zapisana w formacie szesnastkowym. Warto zapytać: czy wystarczy przeliczyć wszystkie późniejsze hashe?
 :END:
 
 *** Dlaczego nie wystarczy przeliczyć hashy? [B03]
@@ -181,7 +181,7 @@ Wprowadzić lex cryptographia jako koncepcję doktrynalną (Wright i De Filippi,
 Co się stanie, gdy automat wyda towar, mimo że umowa jest nieważna?
 
 :NOTES:
-Zachować znaną analogię Szabo. Dodatkowe przypadki: nieprawidłowa cena, wadliwy towar, pomyłka przy płatności. Od działania urządzenia odróżnić skutki cywilnoprawne i roszczenia. Nie przesądzać, że każda czynność małoletniego jest nieważna.
+Omówić analogię automatu z napojami do smart contractu, proponowaną przez Szabo. Dodatkowe przypadki: nieprawidłowa cena, wadliwy towar, pomyłka przy płatności. Od działania urządzenia odróżnić skutki cywilnoprawne i roszczenia. Nie przesądzać, że każda czynność małoletniego jest nieważna.
 :END:
 
 *** Smart contract: program czy umowa? [B05]
@@ -248,7 +248,7 @@ Hard fork wprowadził szczególną zmianę stanu, nie po prostu usunięcie całe
 - Technologiczna autonomia nie oznacza automatycznie wyłączenia prawa.
 
 :NOTES:
-Nawiązać do wcześniejszego wykładu o MiCA, bez przenoszenia jego klasyfikacji tokenów ani opisu aktualnej sytuacji legislacyjnej Polski. MiCA ma określony zakres podmiotowy i przedmiotowy oraz wyłączenia; nie jest generalną ustawą o kodzie. Źródło: https://eur-lex.europa.eu/eli/reg/2023/1114/oj?locale=pl
+Przedstawić MiCA jako przykład prawnej regulacji rynku kryptoaktywów, bez szczegółowego omawiania klasyfikacji tokenów i krajowych przepisów wykonawczych. MiCA ma określony zakres podmiotowy i przedmiotowy oraz wyłączenia; nie jest generalną ustawą o kodzie. Źródło: https://eur-lex.europa.eu/eli/reg/2023/1114/oj?locale=pl
 :END:
 
 * III. Law as Code
