@@ -4,14 +4,8 @@
 #+AUTHOR: Jakub J. Szczerbowski
 #+OPTIONS: num:nil toc:nil date:nil timestamp:nil tags:nil
 
-# Scenariusz: 90 min (I 15, II 45, III 15, IV 15).
-# Proporcja II:III = 75:25. Wprowadzenie wliczone w I.
-# Hierarchia nagłówków: części wykładu, zagadnienia i podzagadnienia; bibliografia na końcu jako materiał do lektury.
-# Szuflady :NOTES: zawierają notatki wykładowcy. Brak osobnych demonstracji kodu.
-# Przykłady i tabele mają charakter samodzielnych ilustracji dydaktycznych.
-
 * I. Prawo, kod i normatywność
-- /Code as Law/ – kod jako mechanizm regulacji zachowania.
+- /Code as (is) Law/ – kod jako mechanizm regulacji zachowania.
 - /Law as Code/ – formalizacja prawa w postaci przetwarzalnej maszynowo.
 - /Law of Code/ – prawo jako regulator technologii.
 
