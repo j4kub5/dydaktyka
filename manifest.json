@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "name": "Dydaktyka — quizy",
+  "author": "j4kub5",
+  "packs": [
+    {
+      "path": "q/es/fundamentos-derecho-civil-ip.md",
+      "language": "es",
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "path": "q/en/digital-law-and-technology-knowledge-review.md",
+      "language": "en",
+      "tags": [
+        "law",
+        "technology"
+      ]
+    },
+    {
+      "path": "q/en/justice-and-civil-disobedience.md",
+      "language": "en",
+      "tags": [
+        "law",
+        "philosophy"
+      ]
+    }
+  ]
+}
