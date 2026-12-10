@@ -4,6 +4,38 @@
   "author": "j4kub5",
   "packs": [
     {
+      "path": "q/pl/logika-nazwy-i-definicje.md",
+      "language": "pl",
+      "tags": [
+        "law",
+        "philosophy"
+      ]
+    },
+    {
+      "path": "q/pl/logika-podzial-logiczny-i-zdania.md",
+      "language": "pl",
+      "tags": [
+        "law",
+        "philosophy"
+      ]
+    },
+    {
+      "path": "q/pl/logika-funktory-i-relacje-uzupelnienie.md",
+      "language": "pl",
+      "tags": [
+        "law",
+        "philosophy"
+      ]
+    },
+    {
+      "path": "q/pl/logika-oceny-normy-i-modalnosci.md",
+      "language": "pl",
+      "tags": [
+        "law",
+        "philosophy"
+      ]
+    },
+    {
       "path": "q/pl/logika-funktory-i-relacje.md",
       "language": "pl",
       "tags": [
