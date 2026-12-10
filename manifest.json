@@ -4,6 +4,14 @@
   "author": "j4kub5",
   "packs": [
     {
+      "path": "q/pl/logika-funktory-i-relacje.md",
+      "language": "pl",
+      "tags": [
+        "law",
+        "philosophy"
+      ]
+    },
+    {
       "path": "q/es/fundamentos-derecho-civil-ip.md",
       "language": "es",
       "tags": [
