@@ -100,7 +100,11 @@ Zbiór zdań ewokuje pytanie, gdy przy ich prawdziwości przynajmniej jedna odpo
 Przykład: Wiemy, że dokument podpisał dokładnie jeden z dwóch ludzi — Adam albo Bartosz. Nie wiemy, który. Informacja ta ewokuje pytanie „Czy dokument podpisał Adam?”.
 
 *** Implikacja erotetyczna
-Pytanie wraz z dodatkowymi przesłankami może prowadzić do kolejnego pytania. W ujęciu IEL prawdziwość odpowiedzi na pierwsze pytanie (przy prawdziwości przesłanek) gwarantuje istnienie prawdziwej odpowiedzi na drugie; każda odpowiedź bezpośrednia na drugie pozwala, przy tych przesłankach, ograniczyć zbiór odpowiedzi na pierwsze (do właściwego podzbioru). Nie jest to implikacja materialna.
+*Implikacja erotetyczna* zachodzi między dwoma pytaniami przy określonym zbiorze przesłanek, jeżeli:
+- gdy przesłanki są prawdziwe i pierwsze pytanie ma przynajmniej jedną prawdziwą odpowiedź bezpośrednią, również drugie pytanie ma przynajmniej jedną taką odpowiedź;
+- każda odpowiedź bezpośrednia na drugie pytanie wraz z przesłankami gwarantuje prawdziwość przynajmniej jednej odpowiedzi z niepustego podzbioru właściwego odpowiedzi bezpośrednich na pierwsze pytanie (dla każdej odpowiedzi na drugie pytanie można dobrać taki podzbiór).
+
+Nie jest to implikacja materialna.
 
 Przykład: dokument podpisała dokładnie jedna z osób: Adam, Bartosz, Cezary, Dorota.
 - Kto podpisał dokument?
@@ -110,7 +114,7 @@ Przykład: dokument podpisała dokładnie jedna z osób: Adam, Bartosz, Cezary, 
 
 Jest to uproszczony scenariusz poszukiwania odpowiedzi: kolejne pytania zależą od wcześniejszych odpowiedzi. Przyjmujemy prawdziwość odpowiedzi i kompletność listy osób.
 
-Źródło: A. Wiśniewski, [[https://doi.org/10.1007/978-94-015-8406-7][The Posing of Questions]] (1995); [[https://doi.org/10.1007/s11225-017-9738-8][Deduction and Reduction Theorems for Inferential Erotetic Logic]] (2018).
+Źródło: A. Wiśniewski, [[https://doi.org/10.1007/978-94-015-8406-7][The Posing of Questions]] (1995); A. Wiśniewski, D. Leszczyńska-Jasion, [[https://doi.org/10.1007/s11229-013-0355-4][Inferential erotetic logic meets inquisitive semantics]], /Synthese/ 192 (2015), s. 1585–1608.
 
 ** Wartość informacyjna pytania
 *** Gra w 20 pytań
