@@ -14,7 +14,7 @@
 - Na końcu prezentacji wskaż użyte narzędzia AI i cel ich wykorzystania albo zadeklaruj, że nie korzystano z AI.
 
 ** Udostępnianie plików i konwencja nazewnictwa
-- Udostępniaj prezentacje na kanale Teams przed prezentacją (zespół zajęć w zakładce udostępnione).
+- Udostępniaj prezentacje na kanale Teams przed prezentacją.
 - Postępuj zgodnie z konwencją nazewnictwa:
 
 =YYYY-MM-DD_NazwiskoImięStudenta1_[…2]_SkróconyTytuł.[pdf|pptx…]=
