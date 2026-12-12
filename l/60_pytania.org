@@ -28,7 +28,7 @@ Pytania zawierają *partykułę pytajną* (przykładowo: „kto”, „w jaki sp
 - pytania do rozstrzygnięcia — wymagające wyboru jednej z wykluczających się odpowiedzi („Czy trójkąt ma trzy czy cztery boki?”, „Czy to prawda, że boli Cię ręka?”) oraz
 - pytania do uzupełnienia — nienarzucające wyboru odpowiedzi, lecz wymagające od adresata pytania jej sformułowania (Pytanie: „Jakie narzędzie jest najwłaściwsze dla tego zadania?” Odpowiedź: „Młotek.”).
 
-W ujęciu Ziembińskiego wszystkie pytania do rozstrzygnięcia są zamknięte, natomiast pytania do uzupełnienia mogą być zamknięte lub otwarte.
+Wszystkie pytania do rozstrzygnięcia są zamknięte, natomiast pytania do uzupełnienia mogą być zamknięte lub otwarte.
 
 | Rodzaj pytania | Zamknięte | Otwarte |
 |----------------+------------+---------|
@@ -89,7 +89,7 @@ Odpowiedzi całkowite nie wprost mogą w pewnych okolicznościach służyć unik
 - świadek: Faktycznie w tym dniu wyjątkowo rozpoczęliśmy pracę nieco później. -- /odpowiedź całkowita nie wprost — wynika z niej odpowiedź „nie”; sprzeczna z poprzednią odpowiedzią/
 
 *** Odpowiedź wyczerpująca
-W terminologii przyjętej w tej notatce odpowiedź jednocześnie właściwą i prawdziwą nazywamy odpowiedzią wyczerpującą. Uwaga: przy pytaniu o wszystkie elementy samo wskazanie jednego prawdziwego przykładu nie wyczerpuje żądanej informacji. Termin ten nie jest odrębną kategorią w omawianym rozdziale Ziembińskiego.
+W terminologii przyjętej w tej notatce odpowiedź jednocześnie właściwą i prawdziwą nazywamy odpowiedzią wyczerpującą. Uwaga: przy pytaniu o wszystkie elementy samo wskazanie jednego prawdziwego przykładu nie wyczerpuje żądanej informacji.
 
 ** Inferencyjna logika erotetyczna
 *Logika erotetyczna* zajmuje się pytaniami i odpowiedziami. Andrzej Wiśniewski rozwinął inferencyjną logikę erotetyczną (IEL), badającą poprawność wnioskowań, których konkluzjami są pytania.
