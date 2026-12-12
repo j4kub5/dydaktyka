@@ -14,7 +14,7 @@ Przykładowo, pytanie „O której wychodzimy do kina?” zakłada, że wychodzi
 
 Presupozycja językowa to informacja traktowana w wypowiedzi jako już przyjęta. Pytanie „Czy Jan przestał palić?” sugeruje, że Jan wcześniej palił, niezależnie od oczekiwanej odpowiedzi „tak” lub „nie”. Nie należy utożsamiać wszystkich presupozycji z formalnymi założeniami dotyczącymi zbioru odpowiedzi.
 
-Założenie fałszywe sprawia, że mamy do czynienia z *pytaniem niewłaściwie postawionym*. Niekiedy źle postawione pytanie może skutkować odpowiedzialnością -- gdy fałszywe założenie narusza dobra prawnie chronione („W jaki sposób Pan kradnie tak ogromne sumy?” zadane osobie uczciwej); trudności może wówczas sprawiać skuteczne zasłonięcie się argumentem, że było to tylko pytanie.
+Fałszywe założenie sprawia, że mamy do czynienia z *pytaniem niewłaściwie postawionym*. Nie wynika stąd jednak, że zawsze wszystkie odpowiedzi właściwe są fałszywe: przy fałszywym założeniu negatywnym mogą być wszystkie prawdziwe. Niekiedy źle postawione pytanie może skutkować odpowiedzialnością -- gdy fałszywe założenie narusza dobra prawnie chronione („W jaki sposób Pan kradnie tak ogromne sumy?” zadane osobie uczciwej); trudności może wówczas sprawiać skuteczne zasłonięcie się argumentem, że było to tylko pytanie.
 
 *** Dana i niewiadoma pytania
 Sposób postawienia pytania może wyznaczać schemat odpowiedzi na nie. Pytanie „Ile czasu zajmuje podróż samochodem z Warszawy do Łodzi?” tworzy schemat odpowiedzi w postaci „Podróż samochodem z Warszawy do Łodzi zajmuje /x/”. Schemat taki nazywany jest *daną pytania* (łac. /datum quaestionis/). Pytania wyznaczające taki schemat nazywamy *pytaniami zamkniętymi*, a niewyznaczające go — *pytaniami otwartymi*.
