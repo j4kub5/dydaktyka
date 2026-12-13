@@ -116,6 +116,8 @@ Jest to uproszczony scenariusz poszukiwania odpowiedzi: kolejne pytania zależą
 
 Źródło: A. Wiśniewski, [[https://doi.org/10.1007/978-94-015-8406-7][The Posing of Questions]] (1995); A. Wiśniewski, D. Leszczyńska-Jasion, [[https://doi.org/10.1007/s11229-013-0355-4][Inferential erotetic logic meets inquisitive semantics]], /Synthese/ 192 (2015), s. 1585–1608.
 
+Literatura uzupełniająca: I. Ciardelli, [[https://doi.org/10.1007/978-3-031-09706-5][Inquisitive Logic: Consequence and Inference in the Realm of Questions]], Springer (Open Access).
+
 ** Wartość informacyjna pytania
 *** Gra w 20 pytań
 Wybierz liczbę całkowitą od 1 do 100. Pozostali mogą zadawać tylko pytania, na które odpowiadasz prawdziwie „tak” lub „nie”.
