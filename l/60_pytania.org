@@ -51,13 +51,13 @@ Niekiedy pytanie może być wadliwe ze względu na *niejednoznaczność słów* 
 Odpowiedź „tak” albo „nie” na powyższe pytanie nie przyniesie zatem pytającemu pewnej wiedzy na temat poglądów adresata pytania.
 
 *** Pytania niewłaściwie postawione, niejasne, złożone, sugestywne i podchwytliwe
-| Rodzaj pytania | Przykład | Charakterystyka |
-|----------------+----------+-----------------|
-| Niewłaściwie postawione | Kiedy przestał Pan przyjmować łapówki? (zadane osobie, która nigdy ich nie przyjmowała) | Oparte na fałszywym założeniu. |
-| Niejasne | Czy nigdy nie można zrobić zbyt wiele dla ludzi starych i chorych? | Nie wiadomo dokładnie, jakiej informacji się żąda. |
-| Złożone | Czy pozwany podpisał i wysłał dokument? | Obejmuje kilka pytań składowych; odpowiedź „nie” nie wskazuje, której czynności zaprzeczono. |
-| Sugestywne | Czy sprawca miał czerwony płaszcz? | Niedostrzegalnie narzuca określoną odpowiedź osobie, która nie jest pewna, jak odpowiedzieć. |
-| Podchwytliwe | Czy zgodzi się Pan zapłacić alimenty na swoje dziecko? | Zmierza do uzyskania odpowiedzi, z której w sposób niezauważalny dla odpowiadającego wynika coś, czego nie zamierzał ujawnić (tu: uznanie spornego ojcostwa). |
+| Rodzaj pytania          | Przykład                                                                                |
+|-------------------------+-----------------------------------------------------------------------------------------|
+| Niewłaściwie postawione | Kiedy przestał Pan przyjmować łapówki? (zadane osobie, która nigdy ich nie przyjmowała) |
+| Niejasne                | Czy nigdy nie można zrobić zbyt wiele dla ludzi starych i chorych?                      |
+| Złożone                 | Czy pozwany podpisał i wysłał dokument?                                                 |
+| Sugestywne              | Czy sprawca miał czerwony płaszcz?                                                      |
+| Podchwytliwe            | Czy zgodzi się Pan zapłacić alimenty na swoje dziecko?                                  |
 
 Kategorie mogą się pokrywać. Pytanie do rozstrzygnięcia nie jest automatycznie sugestywne. Pytanie złożone nie jest samo w sobie wadliwe, lecz może dostarczać zbyt mało informacji, np. gdy nie wiadomo, któremu członowi odpowiadający zaprzecza.
 
@@ -69,12 +69,10 @@ Rozważmy zagadnienie odpowiedzi na przykładzie pytania „Jaka miejscowość j
 
 Może się także zdarzyć, że wyrażenie prawdziwe będzie *odpowiedzią niewłaściwą* -- np. odpowiedź „Trójkąt ma trzy boki” na wskazane pytanie, chociaż jest zdaniem prawdziwym nie należy do zakresu niewiadomej pytania. Oczywiście, odpowiedzią niewłaściwą będzie także nieprawdziwe zdanie „Trójkąt ma pięć boków”. 
 
-| | Prawdziwa | Fałszywa |
-|------------+-----------+----------|
-| Właściwa | Łódź | Szczecin |
+|             | Prawdziwa             | Fałszywa               |
+|-------------+-----------------------+------------------------|
+| Właściwa    | Łódź                  | Szczecin               |
 | Niewłaściwa | Trójkąt ma trzy boki. | Trójkąt ma pięć boków. |
-
-Nazwy miejscowości w tabeli są skrótami pełnych zdań. Odpowiedzią właściwą na pytanie dwuczłonowe do rozstrzygnięcia jest potwierdzenie albo zaprzeczenie.
 
 *** Całkowita i częściowa
 Odpowiedzi można podzielić na:
@@ -93,61 +91,7 @@ Odpowiedzi całkowite nie wprost mogą w pewnych okolicznościach służyć unik
 - świadek: Faktycznie w tym dniu wyjątkowo rozpoczęliśmy pracę nieco później. -- /odpowiedź całkowita nie wprost — wynika z niej odpowiedź „nie”; sprzeczna z poprzednią odpowiedzią/
 
 *** Odpowiedź wyczerpująca
-W terminologii przyjętej w tej notatce odpowiedź jednocześnie właściwą i prawdziwą nazywamy odpowiedzią wyczerpującą. Uwaga: przy pytaniu o wszystkie elementy samo wskazanie jednego prawdziwego przykładu nie wyczerpuje żądanej informacji.
-
-** Inferencyjna logika erotetyczna
-*Logika erotetyczna* zajmuje się pytaniami i odpowiedziami. Andrzej Wiśniewski rozwinął inferencyjną logikę erotetyczną (IEL), badającą poprawność wnioskowań, których konkluzjami są pytania.
-
-*** Ewokowanie pytań
-Zbiór zdań ewokuje pytanie, gdy przy ich prawdziwości przynajmniej jedna odpowiedź bezpośrednia musi być prawdziwa, lecz żadna z osobna nie wynika z tych zdań.
-
-Przykład: Wiemy, że dokument podpisał dokładnie jeden z dwóch ludzi — Adam albo Bartosz. Nie wiemy, który. Informacja ta ewokuje pytanie „Czy dokument podpisał Adam?”.
-
-*** Implikacja erotetyczna
-*Implikacja erotetyczna* zachodzi między dwoma pytaniami przy określonym zbiorze przesłanek, jeżeli:
-- gdy przesłanki są prawdziwe i pierwsze pytanie ma przynajmniej jedną prawdziwą odpowiedź bezpośrednią, również drugie pytanie ma przynajmniej jedną taką odpowiedź;
-- każda odpowiedź bezpośrednia na drugie pytanie wraz z przesłankami gwarantuje prawdziwość przynajmniej jednej odpowiedzi z niepustego podzbioru właściwego odpowiedzi bezpośrednich na pierwsze pytanie (dla każdej odpowiedzi na drugie pytanie można dobrać taki podzbiór).
-
-Nie jest to implikacja materialna.
-
-Przykład: dokument podpisała dokładnie jedna z osób: Adam, Bartosz, Cezary, Dorota.
-- Kto podpisał dokument?
-- Czy podpisujący to Adam lub Bartosz?
-  + Tak — Czy podpisał Adam? Tak: Adam; nie: Bartosz.
-  + Nie — Czy podpisał Cezary? Tak: Cezary; nie: Dorota.
-
-Jest to uproszczony scenariusz poszukiwania odpowiedzi: kolejne pytania zależą od wcześniejszych odpowiedzi. Przyjmujemy prawdziwość odpowiedzi i kompletność listy osób.
-
-Źródło: A. Wiśniewski, [[https://doi.org/10.1007/978-94-015-8406-7][The Posing of Questions]] (1995); A. Wiśniewski, D. Leszczyńska-Jasion, [[https://doi.org/10.1007/s11229-013-0355-4][Inferential erotetic logic meets inquisitive semantics]], /Synthese/ 192 (2015), s. 1585–1608.
-
-Literatura uzupełniająca: I. Ciardelli, [[https://doi.org/10.1007/978-3-031-09706-5][Inquisitive Logic: Consequence and Inference in the Realm of Questions]], Springer (Open Access).
-
-** Wartość informacyjna pytania
-*** Gra w 20 pytań
-Wybierz liczbę całkowitą od 1 do 100. Pozostali mogą zadawać tylko pytania, na które odpowiadasz prawdziwie „tak” lub „nie”.
-
-- Czy liczba jest równa 17? (podział 1/99)
-- Czy liczba jest większa od 50? (podział 50/50)
-
-Które pytanie jest lepsze i dlaczego? Przy jednakowym prawdopodobieństwie liczb i jednakowym koszcie pytań drugi podział jest bardziej informacyjny. Wyszukiwanie binarne pozwala w najgorszym przypadku ustalić liczbę po siedmiu pytaniach: 2^6 = 64, 2^7 = 128.
-
-Pytanie binarne niesie najwyżej jeden bit informacji w sensie Shannona (średnio, przy znanym rozkładzie odpowiedzi); maksimum występuje dla dwóch równie prawdopodobnych odpowiedzi. W praktyce liczy się również wiarygodność odpowiedzi, koszt pytania i jego znaczenie dla sprawy. Nie każde przesłuchanie da się sprowadzić do gry z prawdomównym informatorem.
-
-** Pytania w przesłuchaniu
-Art. 171 § 1 k.p.k. przewiduje swobodną wypowiedź osoby przesłuchiwanej przed pytaniami uzupełniającymi, wyjaśniającymi lub kontrolnymi. § 4 zakazuje pytań sugerujących treść odpowiedzi; § 6 przewiduje uchylanie m.in. takich pytań oraz pytań nieistotnych.
-
-[[https://eli.gov.pl/eli/DU/2026/490/ogl][Kodeks postępowania karnego — Dz.U. 2026 poz. 490, art. 171]].
-
-*** Ćwiczenie: zrekonstruuj przebieg zdarzenia
-Świadek widział część zdarzenia na parkingu. Nie wiemy, czy widział kierowcę, ani jaki pojazd brał udział w zdarzeniu.
-| Pytanie problematyczne | Propozycja |
-|------------------------+------------|
-| Dlaczego kierowca uciekł? | Co działo się później? |
-| Czy kierowca był agresywny i nietrzeźwy? | Co świadek zaobserwował w zachowaniu tej osoby? |
-| Czy sprawca jechał czerwonym samochodem? | Czy świadek widział jakiś pojazd? Jeśli tak, jaki? |
-| Czy świadek nadal podtrzymuje fałszywe zeznania? | Czy świadek podtrzymuje wcześniejsze zeznania? |
-
-Zacznij od swobodnej relacji, następnie ustal brakujące fakty, na końcu sprawdź sprzeczności. Nie zakładaj, że świadek wie wszystko; „nie wiem” i „nie pamiętam” mogą być uzasadnionymi reakcjami, choć nie stanowią odpowiedzi właściwych w ścisłym sensie.
+W terminologii przyjętej w tej notatce odpowiedź jednocześnie właściwą, całkowitą i prawdziwą nazywamy odpowiedzią wyczerpującą. Uwaga: przy pytaniu o wszystkie elementy samo wskazanie jednego prawdziwego przykładu nie wyczerpuje żądanej informacji.
 
 ** FAQ
 *** Czy pytanie z długą odpowiedzią może być pytaniem zamkniętym?
@@ -166,6 +110,6 @@ Tak. Decyduje schemat, nie długość odpowiedzi. „Jaka jest pełna treść §
 ** Zagadka
 Dwoje drzwi: jedne prowadzą do wyjścia, drugie do pułapki. Dwaj strażnicy wiedzą, które drzwi są właściwe, i wiedzą, który z nich mówi prawdę. Jeden zawsze odpowiada prawdziwie, drugi zawsze fałszywie. Możesz zadać jednemu z nich jedno pytanie do rozstrzygnięcia. Jak ustalisz właściwe drzwi?
 
-#+begin_comment
-Rozwiązanie dla wykładowcy: wskaż lewe drzwi i zapytaj: „Czy drugi strażnik powiedziałby, że te drzwi prowadzą do wyjścia?”. Jeśli odpowiedź brzmi „tak”, wybierz prawe, jeśli „nie” — lewe. Prawdomówny relacjonuje fałszywą odpowiedź kłamcy; kłamca fałszuje prawdziwą odpowiedź prawdomównego. W obu przypadkach uzyskujemy negację poprawnej odpowiedzi. Zakładamy, że obaj rozumieją pytanie i odpowiadają zgodnie z regułami zagadki.
-#+end_comment
+
+** Literatura uzupełniająca
+I. Ciardelli, [[https://doi.org/10.1007/978-3-031-09706-5][Inquisitive Logic: Consequence and Inference in the Realm of Questions]], Springer (Open Access).
