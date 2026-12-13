@@ -16,6 +16,10 @@ Presupozycja językowa to informacja traktowana w wypowiedzi jako już przyjęta
 
 Fałszywe założenie sprawia, że mamy do czynienia z *pytaniem niewłaściwie postawionym*. Nie wynika stąd jednak, że zawsze wszystkie odpowiedzi właściwe są fałszywe: przy fałszywym założeniu negatywnym mogą być wszystkie prawdziwe. Niekiedy źle postawione pytanie może skutkować odpowiedzialnością -- gdy fałszywe założenie narusza dobra prawnie chronione („W jaki sposób Pan kradnie tak ogromne sumy?” zadane osobie uczciwej); trudności może wówczas sprawiać skuteczne zasłonięcie się argumentem, że było to tylko pytanie.
 
+Od założenia fałszywego należy odróżnić założenie sporne, którego rozmówca nie akceptuje lub którego jeszcze nie ustalono. Pytanie „Kiedy przestał Pan przyjmować łapówki?” traktuje wcześniejsze przyjmowanie łapówek jako fakt. Nawet jeśli nie wiadomo, czy założenie jest fałszywe, nie należy wymagać odpowiedzi zakładającej jego prawdziwość.
+
+Szczególnym przypadkiem pytania niewłaściwie postawionego jest pytanie do rozstrzygnięcia oparte na fałszywej alternatywie (np. „Czy świadek widział Adama czy Bartosza?”, gdy widział obu lub żadnego, a pytanie zakłada wybór dokładnie jednego).
+
 *** Dana i niewiadoma pytania
 Sposób postawienia pytania może wyznaczać schemat odpowiedzi na nie. Pytanie „Ile czasu zajmuje podróż samochodem z Warszawy do Łodzi?” tworzy schemat odpowiedzi w postaci „Podróż samochodem z Warszawy do Łodzi zajmuje /x/”. Schemat taki nazywany jest *daną pytania* (łac. /datum quaestionis/). Pytania wyznaczające taki schemat nazywamy *pytaniami zamkniętymi*, a niewyznaczające go — *pytaniami otwartymi*.
 
@@ -37,7 +41,7 @@ Wszystkie pytania do rozstrzygnięcia są zamknięte, natomiast pytania do uzupe
 
 Nie utożsamiajmy tej klasyfikacji z potocznym podziałem stosowanym w wywiadach, w którym pytania otwarte często oznaczają wszystkie pytania pozostawiające rozmówcy swobodę sformułowania odpowiedzi.
 
-** Wady pytań i manipulacja
+** Sposób stawiania pytań
 Niekiedy pytanie może być wadliwe ze względu na *niejednoznaczność słów* w nich użytych. Odpowiedź na pytanie „Czy nigdy nie można zrobić zbyt wiele dla ludzi starych i chorych?” będzie wymagała uprzedniego rozstrzygnięcia:
 
 - czy chodzi o kategorię ludzi jednocześnie starych i chorych, czy też o dwie kategorie ludzi, zarówno ludzi starych jak i ludzi chorych;
@@ -46,16 +50,16 @@ Niekiedy pytanie może być wadliwe ze względu na *niejednoznaczność słów* 
 
 Odpowiedź „tak” albo „nie” na powyższe pytanie nie przyniesie zatem pytającemu pewnej wiedzy na temat poglądów adresata pytania.
 
-*** Typowe wady pytań
-| Rodzaj | Przykład | Problem |
-|--------+----------+---------|
-| Obciążone | Kiedy przestał Pan przyjmować łapówki? | Nieustalone założenie wcześniejszego przyjmowania łapówek |
-| Sugestywne | Czy sprawca miał czerwony płaszcz? | Podsuwa szczegół odpowiedzi |
-| Wielokrotne | Czy pozwany podpisał i wysłał dokument? | Odpowiedź „nie” nie wskazuje, której czynności zaprzeczono |
-| Fałszywa alternatywa | Czy świadek widział Adama czy Bartosza? | Możliwe, że nie widział żadnego lub widział obu |
-| Podchwytliwe | Czy zgodzi się Pan zapłacić alimenty na swoje dziecko? | Może przemycać uznanie spornego ojcostwa |
+*** Pytania niewłaściwie postawione, niejasne, złożone, sugestywne i podchwytliwe
+| Rodzaj pytania | Przykład | Charakterystyka |
+|----------------+----------+-----------------|
+| Niewłaściwie postawione | Kiedy przestał Pan przyjmować łapówki? (zadane osobie, która nigdy ich nie przyjmowała) | Oparte na fałszywym założeniu. |
+| Niejasne | Czy nigdy nie można zrobić zbyt wiele dla ludzi starych i chorych? | Nie wiadomo dokładnie, jakiej informacji się żąda. |
+| Złożone | Czy pozwany podpisał i wysłał dokument? | Obejmuje kilka pytań składowych; odpowiedź „nie” nie wskazuje, której czynności zaprzeczono. |
+| Sugestywne | Czy sprawca miał czerwony płaszcz? | Niedostrzegalnie narzuca określoną odpowiedź osobie, która nie jest pewna, jak odpowiedzieć. |
+| Podchwytliwe | Czy zgodzi się Pan zapłacić alimenty na swoje dziecko? | Zmierza do uzyskania odpowiedzi, z której w sposób niezauważalny dla odpowiadającego wynika coś, czego nie zamierzał ujawnić (tu: uznanie spornego ojcostwa). |
 
-Kategorie mogą się pokrywać. Pytanie obciążone nie musi być wadliwe, jeśli jego założenie jest ustalone; pytanie do rozstrzygnięcia nie jest automatycznie sugestywne. Pytanie wielokrotne może być logicznie jednoznaczne, ale dostarczać zbyt mało informacji.
+Kategorie mogą się pokrywać. Pytanie do rozstrzygnięcia nie jest automatycznie sugestywne. Pytanie złożone nie jest samo w sobie wadliwe, lecz może dostarczać zbyt mało informacji, np. gdy nie wiadomo, któremu członowi odpowiadający zaprzecza.
 
 Jak odpowiedzieć na pytanie oparte na błędnym założeniu? Zamiast wybierać spośród narzuconych odpowiedzi należy zakwestionować założenie (np. „Nigdy nie przyjmowałem łapówek”).
 
