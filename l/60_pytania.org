@@ -25,7 +25,7 @@ Sposób postawienia pytania może wyznaczać schemat odpowiedzi na nie. Pytanie 
 
 *Niewiadoma pytania* to miejsce (oznaczone tu zmienną /x/) w schemacie odpowiedzi, które należy uzupełnić. Wyrażenie „2 godziny” jest podstawieniem za /x/, a nie samą niewiadomą.
 
-*Zakres niewiadomej pytania* to klasa elementów, których nazwy można sensownie podstawić za niewiadomą. Dla uproszczenia poniżej mówimy o wyrażeniach oznaczających te elementy. W zakresie niewiadomej pytania będą znajdować się wyrażenia takie jak „2 godziny”, „6 godzin” i „2 minuty”; zwróć jednak uwagę, że nie każda odpowiedź utworzona z wyrażenia należącego do zakresu niewiadomej pytania będzie prawdziwa. Poza zakresem niewiadomej powyższego pytania będą wyrażenia takie jak „150 km” i „dwie i pół tony” ponieważ nie można ich sensownie użyć w schemacie narzuconym przez daną pytania.
+*Zakres niewiadomej pytania* to klasa elementów, których nazwy można sensownie podstawić za niewiadomą. W powyższym przykładzie zakresem niewiadomej jest klasa okresów czasu; można więc podstawić wyrażenia takie jak „2 godziny”, „6 godzin” i „2 minuty”. Nie każda odpowiedź utworzona w ten sposób będzie prawdziwa. Odległość 150 km i masa dwóch i pół tony nie należą do tego zakresu, ponieważ ich określenia nie pasują do schematu odpowiedzi.
 
 ** Budowa pytań
 Pytania zawierają *partykułę pytajną* (przykładowo: „kto”, „w jaki sposób”, „czy”) chociaż niekiedy należy się jej domyślić stosując reguły danego języka (np. z intonacji w języku polskim). Ze względu na użytą partykułę pytajną pytania można podzielić na:
@@ -51,6 +51,10 @@ Niekiedy pytanie może być wadliwe ze względu na *niejednoznaczność słów* 
 Odpowiedź „tak” albo „nie” na powyższe pytanie nie przyniesie zatem pytającemu pewnej wiedzy na temat poglądów adresata pytania.
 
 *** Pytania niewłaściwie postawione, niejasne, złożone, sugestywne i podchwytliwe
+- *Pytanie złożone* — pytanie obejmujące kilka pytań składowych.
+- *Pytanie sugestywne* — pytanie niedostrzegalnie narzucające określoną odpowiedź osobie, która nie jest pewna, jak odpowiedzieć.
+- *Pytanie podchwytliwe* — pytanie zmierzające do uzyskania odpowiedzi, z której w sposób niezauważalny dla odpowiadającego wynika coś, czego nie zamierzał ujawnić.
+
 | Rodzaj pytania          | Przykład                                                                                |
 |-------------------------+-----------------------------------------------------------------------------------------|
 | Niewłaściwie postawione | Kiedy przestał Pan przyjmować łapówki? (zadane osobie, która nigdy ich nie przyjmowała) |
@@ -65,9 +69,9 @@ Jak odpowiedzieć na pytanie oparte na błędnym założeniu? Zamiast wybierać 
 
 ** Odpowiedź
 *** Właściwa i niewłaściwa
-Rozważmy zagadnienie odpowiedzi na przykładzie pytania „Jaka miejscowość jest siedzibą Uniwersytetu Łódzkiego?”. Udzielona na dane pytanie odpowiedź może być uznana za *odpowiedź właściwą*, jeżeli powstaje ona poprzez użycie wyrażenia z zakresu niewiadomej pytania. Odpowiedziami właściwymi dla powyższego pytania będą zarówno „Siedzibą Uniwersytetu Łódzkiego jest Łódź” jak i „Siedzibą Uniwersytetu Łódzkiego jest Szczecin”. Odpowiedź właściwa nie musi być zatem prawdziwa.
+Rozważmy zagadnienie odpowiedzi na przykładzie pytania „Jaka miejscowość jest siedzibą Uniwersytetu Łódzkiego?”. Udzielona na dane pytanie odpowiedź może być uznana za *odpowiedź właściwą*, jeżeli powstaje ona poprzez podstawienie za niewiadomą nazwy elementu z jej zakresu. Odpowiedziami właściwymi dla powyższego pytania będą zarówno „Siedzibą Uniwersytetu Łódzkiego jest Łódź” jak i „Siedzibą Uniwersytetu Łódzkiego jest Szczecin”. Odpowiedź właściwa nie musi być zatem prawdziwa.
 
-Może się także zdarzyć, że wyrażenie prawdziwe będzie *odpowiedzią niewłaściwą* -- np. odpowiedź „Trójkąt ma trzy boki” na wskazane pytanie, chociaż jest zdaniem prawdziwym nie należy do zakresu niewiadomej pytania. Oczywiście, odpowiedzią niewłaściwą będzie także nieprawdziwe zdanie „Trójkąt ma pięć boków”. 
+Może się także zdarzyć, że wyrażenie prawdziwe będzie *odpowiedzią niewłaściwą* -- np. odpowiedź „Trójkąt ma trzy boki” na wskazane pytanie, chociaż jest zdaniem prawdziwym, nie powstaje przez podstawienie nazwy miejscowości za niewiadomą pytania. Oczywiście, odpowiedzią niewłaściwą będzie także nieprawdziwe zdanie „Trójkąt ma pięć boków”. 
 
 |             | Prawdziwa             | Fałszywa               |
 |-------------+-----------------------+------------------------|
@@ -91,7 +95,7 @@ Odpowiedzi całkowite nie wprost mogą w pewnych okolicznościach służyć unik
 - świadek: Faktycznie w tym dniu wyjątkowo rozpoczęliśmy pracę nieco później. -- /odpowiedź całkowita nie wprost — wynika z niej odpowiedź „nie”; sprzeczna z poprzednią odpowiedzią/
 
 *** Odpowiedź wyczerpująca
-W terminologii przyjętej w tej notatce odpowiedź jednocześnie właściwą, całkowitą i prawdziwą nazywamy odpowiedzią wyczerpującą. Uwaga: przy pytaniu o wszystkie elementy samo wskazanie jednego prawdziwego przykładu nie wyczerpuje żądanej informacji.
+*Odpowiedź wyczerpująca* to odpowiedź prawdziwa, dostarczająca wszystkich informacji, których żąda pytanie. Uwaga: przy pytaniu o wszystkie elementy samo wskazanie jednego prawdziwego przykładu nie wyczerpuje żądanej informacji.
 
 ** FAQ
 *** Czy pytanie z długą odpowiedzią może być pytaniem zamkniętym?
@@ -105,7 +109,6 @@ Tak. Decyduje schemat, nie długość odpowiedzi. „Jaka jest pełna treść §
    a ponadto sklasyfikuj to pytanie w ramach podziałów jakie poznałeś.
 3. Ułóż pytanie i udziel na nie odpowiedzi całkowitej wprost, całkowitej nie wprost oraz częściowej.
 4. Wskaż wadę pytania „Czy pozwany nadal ukrywa dokumenty?” i zaproponuj neutralne pytania.
-5. Zaproponuj strategię odgadnięcia jednej z ośmiu możliwości w trzech pytaniach binarnych.
 
 ** Zagadka
 Dwoje drzwi: jedne prowadzą do wyjścia, drugie do pułapki. Dwaj strażnicy wiedzą, które drzwi są właściwe, i wiedzą, który z nich mówi prawdę. Jeden zawsze odpowiada prawdziwie, drugi zawsze fałszywie. Możesz zadać jednemu z nich jedno pytanie do rozstrzygnięcia. Jak ustalisz właściwe drzwi?
