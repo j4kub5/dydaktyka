@@ -95,7 +95,20 @@ Odpowiedzi całkowite nie wprost mogą w pewnych okolicznościach służyć unik
 - świadek: Faktycznie w tym dniu wyjątkowo rozpoczęliśmy pracę nieco później. -- /odpowiedź całkowita nie wprost — wynika z niej odpowiedź „nie”; sprzeczna z poprzednią odpowiedzią/
 
 *** Odpowiedź wyczerpująca
-*Odpowiedź wyczerpująca* to odpowiedź prawdziwa, dostarczająca wszystkich informacji, których żąda pytanie. Uwaga: przy pytaniu o wszystkie elementy samo wskazanie jednego prawdziwego przykładu nie wyczerpuje żądanej informacji.
+*Odpowiedź wyczerpująca* to zdanie prawdziwe, z którego wynika każda prawdziwa odpowiedź właściwa.
+
+Można ponadto rozróżnić:
+- odpowiedź *słabo wyczerpującą* — wskazuje wszystkie prawdziwe odpowiedzi właściwe lub pozwala je wywnioskować;
+- odpowiedź *silnie wyczerpującą* — dodatkowo stwierdza, że wskazane możliwości wyczerpują zbiór prawdziwych odpowiedzi właściwych.
+
+Przykład: „Kto przyszedł na spotkanie?” (przyszli tylko Adam i Barbara).
+- „Adam przyszedł na spotkanie” — odpowiedź niewyczerpująca.
+- „Adam i Barbara przyszli na spotkanie” — odpowiedź słabo wyczerpująca.
+- „Adam i Barbara przyszli na spotkanie, nikt więcej” — odpowiedź silnie wyczerpująca.
+
+Źródła:
+- K. Ajdukiewicz, /Logika pragmatyczna/, rozdział „Pytania i zdania pytajne”; zob. A. Brożek, [[https://doi.org/10.59203/zfn.42.250][Pytania i odpowiedzi. Analiza krytyczna koncepcji Kazimierza Ajdukiewicza]], „Zagadnienia Filozoficzne w Nauce” 42 (2008), s. 137–168, § 11.
+- J. Groenendijk, M. Stokhof, [[https://eprints.illc.uva.nl/id/eprint/640/1/X-1999-02.text.pdf][Questions]], w: J. van Benthem, A. ter Meulen (red.), /Handbook of Logic and Language/, Elsevier, 1997, s. 1055–1124, część „Exhaustiveness”.
 
 ** FAQ
 *** Czy pytanie z długą odpowiedzią może być pytaniem zamkniętym?
