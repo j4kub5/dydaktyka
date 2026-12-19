@@ -4,6 +4,14 @@
   "author": "j4kub5",
   "packs": [
     {
+      "path": "q/pl/logika-pytania-i-odpowiedzi.md",
+      "language": "pl",
+      "tags": [
+        "law",
+        "philosophy"
+      ]
+    },
+    {
       "path": "q/pl/logika-nazwy-i-definicje.md",
       "language": "pl",
       "tags": [
