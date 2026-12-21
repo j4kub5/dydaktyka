@@ -1,4 +1,4 @@
-#+TITLE: Code as Law – Law as Code: Polish–English Glossary
+#+TITLE: Code as Law as Code: Polish–English Glossary
 #+LANGUAGE: en
 #+OPTIONS: num:nil toc:nil date:nil timestamp:nil tags:nil
 
@@ -164,27 +164,6 @@ Suggested phrasing:
 - Designing a system involves interpretive choices before it is deployed.
 - A technically correct implementation may still rest on a legally incorrect model.
 - Access to source code alone does not guarantee an effective legal remedy.
-
-* Speaking notes: terms worth practising
-| Term          | Approximate spoken cue |
-|---------------+------------------------|
-| jurisprudence | joor-iss-PROO-dens     |
-| normativity   | nor-muh-TIV-uh-tee     |
-| constitutive  | kun-STI-tyoo-tiv       |
-| regulative    | REG-yuh-luh-tiv        |
-| legitimacy    | luh-JIT-uh-muh-see     |
-| intermediary  | in-tuh-MEE-dee-uh-ree  |
-| cryptography  | krip-TOG-ruh-fee       |
-| immutable     | ih-MYOO-tuh-buhl       |
-| oracle        | OR-uh-kuhl             |
-| Ethereum      | ih-THEER-ee-um         |
-| restitution   | res-tih-TYOO-shun      |
-| deontic       | dee-ON-tik             |
-| biconditional | by-kun-DISH-uh-nuhl    |
-| judicial      | joo-DISH-uhl           |
-| liability     | ly-uh-BIL-uh-tee       |
-
-These are approximate English speaking cues, not IPA transcriptions. Capital letters mark primary stress.
 
 * Transitions between the four parts
 - Part I → II: We can now move from the theoretical distinction between regulation and law to a concrete technological architecture: Bitcoin.

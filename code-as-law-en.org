@@ -1,4 +1,4 @@
-#+TITLE: Code as Law – Law as Code
+#+TITLE: Code as Law as Code
 #+SUBTITLE: Normativity, Technological Architecture and the Limits of Legal Formalisation
 #+LANGUAGE: en
 #+AUTHOR: Jakub J. Szczerbowski
