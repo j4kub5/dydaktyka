@@ -135,7 +135,7 @@ The hashes are fictional labels and the ledger is a simplified illustration: it 
 *** An attempt to tamper with the ledger
 | Feature       | Block 1 (altered)    | Block 2 (original)   | Block 3 (original)  |
 |---------------+----------------------+----------------------+---------------------|
-| Transaction 1 | Adam → Eva: 0 BTC    | Eva → John: 2 BTC    | John → Adam: 1 BTC  |
+| Transaction 1 | Adam → Eva: 1 BTC    | Eva → John: 2 BTC    | John → Adam: 1 BTC  |
 | Transaction 2 | John → Olivia: 3 BTC | Olivia → Adam: 1 BTC | Eva → Olivia: 2 BTC |
 | Transaction 3 | Olivia → John: 1 BTC | Adam → Olivia: 2 BTC | Olivia → Eva: 1 BTC |
 | Previous hash | 0000                 | A1B2                 | C3D4                |
