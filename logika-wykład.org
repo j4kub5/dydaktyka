@@ -66,7 +66,7 @@ SCHEDULED: <2027-01-17 Sun>
 #+include: l/85_dedukcja.org
 
 * Wykład 10
-SCHEDULED: <2027-01-17 Sun>
+SCHEDULED: <2027-01-24 Sun>
 #+include: l/90_myslenie_zadaniami.org
 #+include: l/94_prawdopodobienstwo.org
 #+include: l/95_przekonywanie.org

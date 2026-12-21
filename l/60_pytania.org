@@ -4,7 +4,7 @@
 ** Wiadomości ogólne
 *Pytanie* jest rodzajem wypowiedzi, której zasadniczym zadaniem jest uzyskanie informacji od adresata pytania[fn:: Inny cel może przyświecać pytaniom retorycznym mającym wywołać w adresacie tych wypowiedzi określony stan bez oczekiwania na odpowiedź. Pytania mogą być również stawiane w celu sprawdzenia wiedzy ich adresata (w kontekście dydaktycznym).].
 
-*Założeniem pytania* nazywamy zdania, które uznajemy za prawdziwe zadając dane pytanie. Pytanie nie jest zdaniem w sensie logicznym: nie jest ani prawdziwe, ani fałszywe; prawdziwe lub fałszywe mogą być jego założenia i odpowiedzi.
+*Założeniami pytania* nazywamy zdania, które uznajemy za prawdziwe, zadając dane pytanie. Pytanie nie jest zdaniem w sensie logicznym: nie jest ani prawdziwe, ani fałszywe; prawdziwe lub fałszywe mogą być jego założenia i odpowiedzi.
 
 Dla typowego pytania zamkniętego, rozpatrywanego jako zbiór odpowiedzi właściwych:
 - *założenie pozytywne* — przynajmniej jedna odpowiedź właściwa jest prawdziwa;
@@ -34,10 +34,10 @@ Pytania zawierają *partykułę pytajną* (przykładowo: „kto”, „w jaki sp
 
 Wszystkie pytania do rozstrzygnięcia są zamknięte, natomiast pytania do uzupełnienia mogą być zamknięte lub otwarte.
 
-| Rodzaj pytania | Zamknięte | Otwarte |
-|----------------+------------+---------|
-| Do rozstrzygnięcia | Czy umowa jest ważna? | — |
-| Do uzupełnienia | Kto podpisał umowę? | Jak doszło do zawarcia umowy? |
+| Rodzaj pytania     | Zamknięte             | Otwarte                       |
+|--------------------+-----------------------+-------------------------------|
+| Do rozstrzygnięcia | Czy umowa jest ważna? | —                             |
+| Do uzupełnienia    | Kto podpisał umowę?   | Jak doszło do zawarcia umowy? |
 
 Nie utożsamiajmy tej klasyfikacji z potocznym podziałem stosowanym w wywiadach, w którym pytania otwarte często oznaczają wszystkie pytania pozostawiające rozmówcy swobodę sformułowania odpowiedzi.
 
@@ -83,7 +83,7 @@ Odpowiedzi można podzielić na:
 - odpowiedzi *całkowite*:
   + odpowiedzi *całkowite wprost* – to odpowiedzi właściwe podążające za schematem odpowiedzi wyznaczonym przez pytanie (np. „Siedzibą Uniwersytetu Łódzkiego jest Gdańsk”),
   + odpowiedzi *całkowite nie wprost* - nie podążające za schematem odpowiedzi, lecz zawierające informacje wystarczające do ustalenia odpowiedzi właściwej (np. „Siedzibą Uniwersytetu Łódzkiego jest stolica województwa łódzkiego”, „Siedzibą Uniwersytetu Łódzkiego jest miejscowość, w której urodził się Fryderyk Chopin” — odpowiedź fałszywa, wskazująca pośrednio Żelazową Wolę), 
-- odpowiedzi *częściowe* - nie będąc odpowiedziami właściwymi posiadają wartość informacyjną pozwalającą wykluczyć niektóre odpowiedzi właściwe (np. „Siedzibą Uniwersytetu Łódzkiego jest pewne miasto w województwie łódzkim”).
+- odpowiedzi *częściowe* – nie są odpowiedziami właściwymi; nie wynika z nich żadna odpowiedź właściwa, lecz wynika z nich negacja co najmniej jednej odpowiedzi właściwej (np. „Siedzibą Uniwersytetu Łódzkiego jest pewne miasto w województwie łódzkim”).
 
 Odpowiedzi całkowite nie wprost mogą w pewnych okolicznościach służyć unikaniu odpowiedzi bezpośredniej, ale sama ich forma nie świadczy o zamiarze ukrywania prawdy. Mogą być naturalnym lub bardziej informacyjnym sposobem odpowiedzi. Przyjrzyj się temu dialogowi:
 
