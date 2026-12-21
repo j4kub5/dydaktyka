@@ -1,68 +1,131 @@
 * Pytania
 *Rozdział w podręczniku:* 11
 
-* Wiadomości ogólne
-*Pytanie* jest rodzajem wypowiedzi, której zasadniczym zadaniem jest uzyskanie informacji od adresata pytania[fn:: Inny cel może przyświecać pytaniom retorycznym mającym wywołać w adresacie tych wypowiedzi określony stan bez oczekiwania na odpowiedź. Pytania mogą być również stawiane w celu sprawdzenia wiedzy ich adresata (w kontekście dydaktycznym).].
+** Wiadomości ogólne
+*Pytanie* jest rodzajem wypowiedzi, której zasadniczym zadaniem jest uzyskanie informacji od adresata pytania[fn:: Inny cel może przyświecać pytaniom retorycznym mającym wywołać w adresacie tych wypowiedzi określony stan bez oczekiwania na odpowiedź. Pytania mogą być również stawiane w celu sprawdzenia wiedzy ich adresata (w kontekście dydaktycznym).].
 
-*Założeniem pytania* nazywamy zdania, które uznajemy za prawdziwe zadając dane pytanie. Przykładowo, pytanie „O której wychodzimy do kina?” przyjmuje założenie, że wychodzimy do kina (założenie pozytywne) oraz, że są takie godziny o których nie wychodzimy do kina (założenie negatywne).
+*Założeniami pytania* nazywamy zdania, które uznajemy za prawdziwe, zadając dane pytanie. Pytanie nie jest zdaniem w sensie logicznym: nie jest ani prawdziwe, ani fałszywe; prawdziwe lub fałszywe mogą być jego założenia i odpowiedzi.
 
-Założenie fałszywe sprawia, że mamy do czynienia z *pytaniem niewłaściwie postawionym*. Niekiedy źle postawione pytanie może skutkować odpowiedzialnością -- gdy fałszywe założenie narusza dobra prawnie chronione („W jaki sposób Pan kradnie tak ogromne sumy?” zadane osobie uczciwej); trudności może wówczas sprawiać skuteczne zasłonięcie się argumentem, że było to tylko pytanie.
+Dla typowego pytania zamkniętego, rozpatrywanego jako zbiór odpowiedzi właściwych:
+- *założenie pozytywne* — przynajmniej jedna odpowiedź właściwa jest prawdziwa;
+- *założenie negatywne* — przynajmniej jedna odpowiedź właściwa jest fałszywa.
 
-Sposób postawienia pytania może wyznaczać schemat odpowiedzi na nie. Pytanie „Ile czasu zajmuje podróż samochodem z Warszawy do Łodzi?” tworzy schemat odpowiedzi w postaci „Podróż samochodem z Warszawy do Łodzi zajmuje /x/. Schemat taki nazywany jest *daną pytania* (łac. /datum quaestionis/). Pytania nieokreślające schematu odpowiedzi nazywamy *pytaniami otwartymi*.
+Przykładowo, pytanie „O której wychodzimy do kina?” zakłada, że wychodzimy do kina o pewnej godzinie oraz że nie wychodzimy o każdej z rozpatrywanych godzin. W pytaniu „Czy wychodzimy do kina?” odpowiedzią właściwą jest potwierdzenie albo zaprzeczenie; przy dwuwartościowości oba założenia są banalne.
 
-*Niewiadomą pytania* nazywamy wyrażenie, którego podstawienie w danej pytania skutkuje otrzymaniem odpowiedzi. Niewiadomą powyższego pytania będzie zatem wyrażenie określające czas podróży samochodem z Warszawy do Łodzi.
+Presupozycja językowa to informacja traktowana w wypowiedzi jako już przyjęta. Pytanie „Czy Jan przestał palić?” sugeruje, że Jan wcześniej palił, niezależnie od oczekiwanej odpowiedzi „tak” lub „nie”. Nie należy utożsamiać wszystkich presupozycji z formalnymi założeniami dotyczącymi zbioru odpowiedzi.
 
-Zbiór wyrażeń możliwych do wstawienia w miejsce niewiadomej pytania nazywamy *zakresem niewiadomej pytania*. W zakresie niewiadomej pytania będą znajdować się wyrażenia takie jak „2 godziny”, „6 godzin” i „2 minuty”; zwróć jednak uwagę, że nie każda odpowiedź utworzona z wyrażenia należącego do zakresu niewiadomej pytania będzie prawdziwa. Poza zakresem niewiadomej powyższego pytania będą wyrażenia takie jak „150 km” i „dwie i pół tony” ponieważ nie można ich sensownie użyć w schemacie narzuconym przez daną pytania.
+Fałszywe założenie sprawia, że mamy do czynienia z *pytaniem niewłaściwie postawionym*. Nie wynika stąd jednak, że zawsze wszystkie odpowiedzi właściwe są fałszywe: przy fałszywym założeniu negatywnym mogą być wszystkie prawdziwe. Niekiedy źle postawione pytanie może skutkować odpowiedzialnością -- gdy fałszywe założenie narusza dobra prawnie chronione („W jaki sposób Pan kradnie tak ogromne sumy?” zadane osobie uczciwej); trudności może wówczas sprawiać skuteczne zasłonięcie się argumentem, że było to tylko pytanie.
+
+Od założenia fałszywego należy odróżnić założenie sporne, którego rozmówca nie akceptuje lub którego jeszcze nie ustalono. Pytanie „Kiedy przestał Pan przyjmować łapówki?” traktuje wcześniejsze przyjmowanie łapówek jako fakt. Nawet jeśli nie wiadomo, czy założenie jest fałszywe, nie należy wymagać odpowiedzi zakładającej jego prawdziwość.
+
+Szczególnym przypadkiem pytania niewłaściwie postawionego jest pytanie do rozstrzygnięcia oparte na fałszywej alternatywie (np. „Czy świadek widział Adama czy Bartosza?”, gdy widział obu lub żadnego, a pytanie zakłada wybór dokładnie jednego).
+
+*** Dana i niewiadoma pytania
+Sposób postawienia pytania może wyznaczać schemat odpowiedzi na nie. Pytanie „Ile czasu zajmuje podróż samochodem z Warszawy do Łodzi?” tworzy schemat odpowiedzi w postaci „Podróż samochodem z Warszawy do Łodzi zajmuje /x/”. Schemat taki nazywany jest *daną pytania* (łac. /datum quaestionis/). Pytania wyznaczające taki schemat nazywamy *pytaniami zamkniętymi*, a niewyznaczające go — *pytaniami otwartymi*.
+
+*Niewiadoma pytania* to miejsce (oznaczone tu zmienną /x/) w schemacie odpowiedzi, które należy uzupełnić. Wyrażenie „2 godziny” jest podstawieniem za /x/, a nie samą niewiadomą.
+
+*Zakres niewiadomej pytania* to klasa elementów, których nazwy można sensownie podstawić za niewiadomą. W powyższym przykładzie zakresem niewiadomej jest klasa okresów czasu; można więc podstawić wyrażenia takie jak „2 godziny”, „6 godzin” i „2 minuty”. Nie każda odpowiedź utworzona w ten sposób będzie prawdziwa. Odległość 150 km i masa dwóch i pół tony nie należą do tego zakresu, ponieważ ich określenia nie pasują do schematu odpowiedzi.
 
 ** Budowa pytań
-Pytania zawierają *partykułę pytajną* (przykładowo: „kto”, „w jaki sposób”, „czy”) chociaż niekiedy należy się jej domyślić stosując reguły danego języka (np. z intonacji w języku polskim). Ze względu na użytą partykułę pytajną pytania można podzielić na:
-- pytania do rozstrzygnięcia — wymagające wyboru jednej z wykluczających się odpowiedzi („Czy trójkąt mają trzy czy cztery boki?”, „Czy to prawda, że boli Cię ręka?”) oraz
+Pytania zawierają *partykułę pytajną* (przykładowo: „kto”, „w jaki sposób”, „czy”) chociaż niekiedy należy się jej domyślić stosując reguły danego języka (np. z intonacji w języku polskim). Ze względu na użytą partykułę pytajną pytania można podzielić na:
+- pytania do rozstrzygnięcia — wymagające wyboru jednej z wykluczających się odpowiedzi („Czy trójkąt ma trzy czy cztery boki?”, „Czy to prawda, że boli Cię ręka?”) oraz
 - pytania do uzupełnienia — nienarzucające wyboru odpowiedzi, lecz wymagające od adresata pytania jej sformułowania (Pytanie: „Jakie narzędzie jest najwłaściwsze dla tego zadania?” Odpowiedź: „Młotek.”).
 
-Niekiedy pytanie może być wadliwe ze względu na *niejednoznaczność słów* w nich użytych. Odpowiedź na pytanie „Czy nigdy nie można zrobić zbyt wiele dla ludzi starych i chorych?” będzie wymagała uprzedniego rozstrzygnięcia:
+Wszystkie pytania do rozstrzygnięcia są zamknięte, natomiast pytania do uzupełnienia mogą być zamknięte lub otwarte.
 
-- czy chodzi o kategorię ludzi jednocześnie starych i chorych, czy też o dwie kategorie ludzi, zarówno ludzi starych jak i ludzi chorych;
+| Rodzaj pytania     | Zamknięte             | Otwarte                       |
+|--------------------+-----------------------+-------------------------------|
+| Do rozstrzygnięcia | Czy umowa jest ważna? | —                             |
+| Do uzupełnienia    | Kto podpisał umowę?   | Jak doszło do zawarcia umowy? |
+
+Nie utożsamiajmy tej klasyfikacji z potocznym podziałem stosowanym w wywiadach, w którym pytania otwarte często oznaczają wszystkie pytania pozostawiające rozmówcy swobodę sformułowania odpowiedzi.
+
+** Sposób stawiania pytań
+Niekiedy pytanie może być wadliwe ze względu na *niejednoznaczność słów* w nich użytych. Odpowiedź na pytanie „Czy nigdy nie można zrobić zbyt wiele dla ludzi starych i chorych?” będzie wymagała uprzedniego rozstrzygnięcia:
+
+- czy chodzi o kategorię ludzi jednocześnie starych i chorych, czy też o dwie kategorie ludzi, zarówno ludzi starych jak i ludzi chorych;
 - czy zwrot „nigdy nie można” oznacza negatywną ocenę nadmiernych wysiłków, czy też pozytywną ocenę podejmowania jak największych wysiłków;
 - jaki poziom nakładów przekroczy próg wskazywany przez pojęcie „zbyt wiele”.
 
 Odpowiedź „tak” albo „nie” na powyższe pytanie nie przyniesie zatem pytającemu pewnej wiedzy na temat poglądów adresata pytania.
 
+*** Pytania niewłaściwie postawione, niejasne, złożone, sugestywne i podchwytliwe
+- *Pytanie złożone* — pytanie obejmujące kilka pytań składowych.
+- *Pytanie sugestywne* — pytanie niedostrzegalnie narzucające określoną odpowiedź osobie, która nie jest pewna, jak odpowiedzieć.
+- *Pytanie podchwytliwe* — pytanie zmierzające do uzyskania odpowiedzi, z której w sposób niezauważalny dla odpowiadającego wynika coś, czego nie zamierzał ujawnić.
+
+| Rodzaj pytania          | Przykład                                                                                |
+|-------------------------+-----------------------------------------------------------------------------------------|
+| Niewłaściwie postawione | Kiedy przestał Pan przyjmować łapówki? (zadane osobie, która nigdy ich nie przyjmowała) |
+| Niejasne                | Czy nigdy nie można zrobić zbyt wiele dla ludzi starych i chorych?                      |
+| Złożone                 | Czy pozwany podpisał i wysłał dokument?                                                 |
+| Sugestywne              | Czy sprawca miał czerwony płaszcz?                                                      |
+| Podchwytliwe            | Czy zgodzi się Pan zapłacić alimenty na swoje dziecko?                                  |
+
+Kategorie mogą się pokrywać. Pytanie do rozstrzygnięcia nie jest automatycznie sugestywne. Pytanie złożone nie jest samo w sobie wadliwe, lecz może dostarczać zbyt mało informacji, np. gdy nie wiadomo, któremu członowi odpowiadający zaprzecza.
+
+Jak odpowiedzieć na pytanie oparte na błędnym założeniu? Zamiast wybierać spośród narzuconych odpowiedzi należy zakwestionować założenie (np. „Nigdy nie przyjmowałem łapówek”).
+
 ** Odpowiedź
-*** Właściwa i niewłaściwa
-Rozważmy zagadnienie odpowiedzi na przykładzie pytania „Jaka miejscowość jest siedzibą Uniwersytetu Łódzkiego?”. Udzielona na dane pytanie odpowiedź może być uznana za *odpowiedź właściwą*, jeżeli powstaje ona poprzez użycie wyrażenia z zakresu niewiadomej pytania. Odpowiedziami właściwymi dla powyższego pytania będą zarówno „Siedzibą Uniwersytetu Łódzkiego jest Łódź” jak i „Siedzibą Uniwersytetu Łódzkiego jest Szczecin”. Odpowiedź właściwa nie musi być zatem prawdziwa.
+*** Właściwa i niewłaściwa
+Rozważmy zagadnienie odpowiedzi na przykładzie pytania „Jaka miejscowość jest siedzibą Uniwersytetu Łódzkiego?”. Udzielona na dane pytanie odpowiedź może być uznana za *odpowiedź właściwą*, jeżeli powstaje ona poprzez podstawienie za niewiadomą nazwy elementu z jej zakresu. Odpowiedziami właściwymi dla powyższego pytania będą zarówno „Siedzibą Uniwersytetu Łódzkiego jest Łódź” jak i „Siedzibą Uniwersytetu Łódzkiego jest Szczecin”. Odpowiedź właściwa nie musi być zatem prawdziwa.
 
-Może się także zdarzyć, że wyrażenie prawdziwe będzie *odpowiedzą niewłaściwą* -- np. odpowiedź „Trójkąt ma trzy boki” na wskazane pytanie, chociaż jest zdaniem prawdziwym nie należy do zakresu niewiadomej pytania. Oczywiście, odpowiedzią niewłaściwą będzie także nieprawdziwe zdanie „Trójkąt ma pięć boków”. 
+Może się także zdarzyć, że wyrażenie prawdziwe będzie *odpowiedzią niewłaściwą* -- np. odpowiedź „Trójkąt ma trzy boki” na wskazane pytanie, chociaż jest zdaniem prawdziwym, nie powstaje przez podstawienie nazwy miejscowości za niewiadomą pytania. Oczywiście, odpowiedzią niewłaściwą będzie także nieprawdziwe zdanie „Trójkąt ma pięć boków”. 
 
-*** Całkowita i częściowa
+|             | Prawdziwa             | Fałszywa               |
+|-------------+-----------------------+------------------------|
+| Właściwa    | Łódź                  | Szczecin               |
+| Niewłaściwa | Trójkąt ma trzy boki. | Trójkąt ma pięć boków. |
+
+*** Całkowita i częściowa
 Odpowiedzi można podzielić na:
 - odpowiedzi *całkowite*:
   + odpowiedzi *całkowite wprost* – to odpowiedzi właściwe podążające za schematem odpowiedzi wyznaczonym przez pytanie (np. „Siedzibą Uniwersytetu Łódzkiego jest Gdańsk”),
-  + odpowiedzi *całkowite nie wprost* - nie podążające za schematem odpowiedzi, lecz zawierające informacje wystarczające do ustalenia odpowiedzi właściwej (np. „Siedzibą Uniwersytetu Łódzkiego jest stolica województwa łódzkiego”, „Siedzibą Uniwersytetu Łódzkiego jest miejscowość, w której urodził się Fryderyk Chopin”), 
-- odpowiedzi *częściowe* - nie będąc odpowiedziami właściwymi posiadają wartość informacyjną pozwalającą wykluczyć niektóre odpowiedzi właściwe (np. „Siedzibą Uniwersytetu Łódzkiego jest pewne miasto w województwie łódzkim”).
+  + odpowiedzi *całkowite nie wprost* - nie podążające za schematem odpowiedzi, lecz zawierające informacje wystarczające do ustalenia odpowiedzi właściwej (np. „Siedzibą Uniwersytetu Łódzkiego jest stolica województwa łódzkiego”, „Siedzibą Uniwersytetu Łódzkiego jest miejscowość, w której urodził się Fryderyk Chopin” — odpowiedź fałszywa, wskazująca pośrednio Żelazową Wolę), 
+- odpowiedzi *częściowe* – nie są odpowiedziami właściwymi; nie wynika z nich żadna odpowiedź właściwa, lecz wynika z nich negacja co najmniej jednej odpowiedzi właściwej (np. „Siedzibą Uniwersytetu Łódzkiego jest pewne miasto w województwie łódzkim”).
 
-Odpowiedzi całkowite nie wprost mogą stanowić informację o woli ukrycia prawdy. Przyjrzyj się temu dialogowi:
+Odpowiedzi całkowite nie wprost mogą w pewnych okolicznościach służyć unikaniu odpowiedzi bezpośredniej, ale sama ich forma nie świadczy o zamiarze ukrywania prawdy. Mogą być naturalnym lub bardziej informacyjnym sposobem odpowiedzi. Przyjrzyj się temu dialogowi:
 
 - pełnomocnik powoda: Czy świadek był pracownikiem pozwanego?
 - świadek: Tak. -- /odpowiedź całkowita wprost/
-- pełnomocnik powoda: Czy w dniu 15 czerwca 2022 r. rozpoczęli Państwo prace na budowie o godzinie wskazanej w harmonogramie robót, tj. o godzinie 8:00? 
-- świadek: Zawsze robiliśmy wszystko zgodnie z harmonogramem. -- /odpowiedź całkowita nie wprost, jak się okaże za chwilę, odpowiedź jest nieprawdziwa/
+- pełnomocnik powoda: Czy w dniu 15 czerwca 2022 r. rozpoczęli Państwo prace na budowie o godzinie wskazanej w harmonogramie robót, tj. o godzinie 8:00? 
+- świadek: Zawsze robiliśmy wszystko zgodnie z harmonogramem. -- /odpowiedź całkowita nie wprost, jak się okaże za chwilę, odpowiedź jest nieprawdziwa/
 - pełnomocnik powoda: Proszę odpowiedzieć odnosząc się do tego konkretnego dnia.
-- świadek: Faktycznie w tym dniu wyjątkowo rozpoczęliśmy pracę nieco później. -- /odpowiedź całkowita wprost, jednak sprzeczna z odpowiedzią udzieloną powyżej/
+- świadek: Faktycznie w tym dniu wyjątkowo rozpoczęliśmy pracę nieco później. -- /odpowiedź całkowita nie wprost — wynika z niej odpowiedź „nie”; sprzeczna z poprzednią odpowiedzią/
 
 *** Odpowiedź wyczerpująca
-Odpowiedź jednocześnie właściwa i prawdziwa to odpowiedź wyczerpująca.
+*Odpowiedź wyczerpująca* to zdanie prawdziwe, z którego wynika każda prawdziwa odpowiedź właściwa.
 
-** TODO FAQ
-*** TODO Czy pytanie z długą odpowiedzią może być pytaniem zamkniętym?
+Można ponadto rozróżnić:
+- odpowiedź *słabo wyczerpującą* — wskazuje wszystkie prawdziwe odpowiedzi właściwe lub pozwala je wywnioskować;
+- odpowiedź *silnie wyczerpującą* — dodatkowo stwierdza, że wskazane możliwości wyczerpują zbiór prawdziwych odpowiedzi właściwych.
+
+Przykład: „Kto przyszedł na spotkanie?” (przyszli tylko Adam i Barbara).
+- „Adam przyszedł na spotkanie” — odpowiedź niewyczerpująca.
+- „Adam i Barbara przyszli na spotkanie” — odpowiedź słabo wyczerpująca.
+- „Adam i Barbara przyszli na spotkanie, nikt więcej” — odpowiedź silnie wyczerpująca.
+
+Źródła:
+- K. Ajdukiewicz, /Logika pragmatyczna/, rozdział „Pytania i zdania pytajne”; zob. A. Brożek, [[https://doi.org/10.59203/zfn.42.250][Pytania i odpowiedzi. Analiza krytyczna koncepcji Kazimierza Ajdukiewicza]], „Zagadnienia Filozoficzne w Nauce” 42 (2008), s. 137–168, § 11.
+- J. Groenendijk, M. Stokhof, [[https://eprints.illc.uva.nl/id/eprint/640/1/X-1999-02.text.pdf][Questions]], w: J. van Benthem, A. ter Meulen (red.), /Handbook of Logic and Language/, Elsevier, 1997, s. 1055–1124, część „Exhaustiveness”.
+
+** FAQ
+*** Czy pytanie z długą odpowiedzią może być pytaniem zamkniętym?
+Tak. Decyduje schemat, nie długość odpowiedzi. „Jaka jest pełna treść § 1 tej umowy?” wyznacza schemat „Pełna treść § 1 brzmi x”, choć x może być długim tekstem. Pytanie „Jak oceniasz tę umowę?” nie wyznacza podobnego schematu.
 ** Zadania
 1. Wskaż założenia pytania „Czy Adam jest mężem Doroty czy Anny?”.
-2. Dla pytania „Jakie jest największe pod względem powierzchni państwo w Europie?” wskaż:
+2. Dla pytania „Jakie jest największe pod względem powierzchni państwo w Europie?” wskaż:
    a) daną pytania,
    b) niewiadomą pytania,
    c) zakres niewiadomej pytania,
-   a ponadto sklasyfikuj to pytanie w ramach podziałów jakie poznałeś.
-3. Ułóż pytanie i udziel na nie odpowiedzi właściwej (wprost i nie wprost) oraz odpowiedzi częściowej.
+   a ponadto sklasyfikuj to pytanie w ramach podziałów jakie poznałeś.
+3. Ułóż pytanie i udziel na nie odpowiedzi całkowitej wprost, całkowitej nie wprost oraz częściowej.
+4. Wskaż wadę pytania „Czy pozwany nadal ukrywa dokumenty?” i zaproponuj neutralne pytania.
 
 ** Zagadka
-Spotykasz osobę, o której wiesz, że jest prawdziwkiem albo fałszywkiem. Czy ta osoba może powiedzieć zdanie: „Jestem fałszywkiem lub trójkąt ma cztery boki”?
+Dwoje drzwi: jedne prowadzą do wyjścia, drugie do pułapki. Dwaj strażnicy wiedzą, które drzwi są właściwe, i wiedzą, który z nich mówi prawdę. Jeden zawsze odpowiada prawdziwie, drugi zawsze fałszywie. Możesz zadać jednemu z nich jedno pytanie do rozstrzygnięcia. Jak ustalisz właściwe drzwi?
 
+
+** Literatura uzupełniająca
+I. Ciardelli, [[https://doi.org/10.1007/978-3-031-09706-5][Inquisitive Logic: Consequence and Inference in the Realm of Questions]], Springer (Open Access).
