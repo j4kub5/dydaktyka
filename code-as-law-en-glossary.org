@@ -1,0 +1,171 @@
+#+TITLE: Code as Law as Code: Polish–English Glossary
+#+LANGUAGE: en
+#+OPTIONS: num:nil toc:nil date:nil timestamp:nil tags:nil
+
+Companion to [[file:code-as-law-en.org][the English lecture]]. Bilingual preparation notes for the lecturer; not an additional part of the 90-minute presentation. British English is used consistently in the lecture (e.g. formalisation, behaviour, organisation, authorise); original publication titles retain their spelling.
+
+* I. Jurisprudence and regulation
+| Polski                      | English                            | Usage                                                   |
+|-----------------------------+------------------------------------+---------------------------------------------------------|
+| normatywność                | normativity                        | The normative dimension of a rule                       |
+| teoria prawa                | jurisprudence / legal theory       | Jurisprudence here means legal philosophy, not case law |
+| norma prawna                | legal norm / legal rule            | Legal norm for the abstract normative concept           |
+| reguła                      | rule                               | Hart's primary and secondary rules                      |
+| obowiązywanie prawa         | legal validity                     | Distinguish validity from effectiveness and legitimacy  |
+| skuteczność                 | effectiveness                      | A rule may be valid but ineffective                     |
+| legitymizacja / legitymacja | legitimation / legitimacy          | Process versus justified authority or status            |
+| powinność                   | ought / normative requirement      | Distinguish ought from can                              |
+| nie wolno                   | must not / is prohibited           | Normative prohibition                                   |
+| nie można                   | cannot / is technically impossible | Factual or technical impossibility in this lecture      |
+| mechanizmy regulacji        | modalities of regulation           | Lessig's four modalities                                |
+| normy społeczne             | social norms                       | Informal social constraints                             |
+| architektura regulacyjna    | regulatory architecture            | Regulation through design                               |
+| reguły pierwotne            | primary rules                      | Hart                                                    |
+| reguły wtórne               | secondary rules                    | Hart                                                    |
+| reguła uznania              | rule of recognition                | Social practice among officials                         |
+| reguła zmiany               | rule of change                     | Hart's secondary rules                                  |
+| reguła orzekania            | rule of adjudication               | Hart's secondary rules                                  |
+| wewnętrzny aspekt reguły    | internal aspect of a rule          | Treating a rule as a standard                           |
+| wewnętrzny punkt widzenia   | internal point of view             | Hart; not merely subjective preference                  |
+| reguła konstytutywna        | constitutive rule                  | What counts as an institutional act                     |
+| reguła regulatywna          | regulative rule                    | A rule governing behaviour                              |
+| porządek normatywny         | normative order                    | Not necessarily a legal system                          |
+| naruszenie normy            | breach / violation of a rule       | Breach for a legal duty; violation also works           |
+
+Suggested phrasing:
+- Code can regulate behaviour without itself being law.
+- What is prohibited is not necessarily impossible, and what is technically possible is not necessarily permitted.
+- Technical effectiveness does not establish legal validity or legitimacy.
+
+* II. Blockchain and smart contracts
+| Polski                          | English                                     | Usage                                                  |
+|---------------------------------+---------------------------------------------+--------------------------------------------------------|
+| pośrednik                       | intermediary                                | Central or trusted intermediary                        |
+| podwójne wydatkowanie           | double spending                             | The double-spending problem                            |
+| podpis cyfrowy                  | digital signature                           | Authorisation of spending                              |
+| księga rozproszona              | distributed ledger                          | A shared transaction record                            |
+| funkcja skrótu                  | hash function                               | Not encryption                                         |
+| skrót                           | hash / digest                               | The output of a hash function                          |
+| kolizja                         | collision                                   | Distinct inputs with the same hash                     |
+| odporność na kolizje            | collision resistance                        | A cryptographic property                               |
+| odporność na odtworzenie danych | preimage resistance                         | Difficulty of finding an input matching a given hash   |
+| szyfrowanie                     | encryption                                  | Distinct from hashing                                  |
+| blok                            | block                                       | A block of transactions                                |
+| skrót poprzedniego bloku        | previous block hash                         | A reference to the preceding block                     |
+| blok genezy                     | genesis block                               | First block of a blockchain                            |
+| węzeł                           | node                                        | A participant running protocol software                |
+| walidacja                       | validation                                  | Checking compliance with protocol rules                |
+| konsensus                       | consensus                                   | Agreement on the ledger history                        |
+| dowód pracy                     | proof of work (PoW)                         | Consensus-related mechanism                            |
+| skumulowana praca               | cumulative proof of work                    | Chain selection in Bitcoin                             |
+| niezmienność                    | immutability                                | Conditional, not absolute                              |
+| reorganizacja łańcucha          | chain reorganisation                        | A change in the accepted chain history                 |
+| fałszerstwo / manipulacja       | tampering                                   | Altering ledger data; not a legal finding of forgery   |
+| niewydane wyjście transakcji    | unspent transaction output (UTXO)           | Bitcoin's transaction model                            |
+| transakcja coinbase             | coinbase transaction                        | Not the name of an exchange in this context            |
+| automat z napojami              | vending machine                             | Szabo's analogy                                        |
+| umowa                           | contract                                    | Distinguish legal contract from executable program     |
+| smart kontrakt                  | smart contract                              | May or may not implement a legal contract              |
+| samowykonalność                 | self-execution                              | Conditional execution after invocation                 |
+| wykonanie programu              | program execution                           | Computational operation                                |
+| wykonanie zobowiązania          | performance of an obligation                | Legal performance, not merely program execution        |
+| świadczenie                     | performance / payment / benefit             | Choose according to context                            |
+| należność świadczenia           | legal entitlement to performance            | Payment legally due                                    |
+| wyrocznia                       | oracle                                      | Provides data to a smart contract                      |
+| zwolnienie środków              | release of funds                            | Triggered by the contract                              |
+| nieważność umowy                | invalidity of a contract                    | Voidness is more specific; avoid automatic equivalence |
+| roszczenie restytucyjne         | restitutionary claim                        | Depends on the applicable legal system                 |
+| wadliwy towar                   | defective goods                             | Private-law example                                    |
+| małoletni                       | minor                                       | Legal effects vary by jurisdiction                     |
+| podatność                       | vulnerability                               | A weakness in the program                              |
+| rozwidlenie łańcucha            | chain fork                                  | Distinguish from a legal division                      |
+| hard fork                       | hard fork                                   | A non-backwards-compatible protocol change             |
+| zarządzanie protokołem          | protocol governance                         | Not the same as government                             |
+| organizacja autonomiczna        | decentralised autonomous organisation (DAO) | The DAO refers to the specific 2016 project            |
+| kryptoaktywo                    | crypto-asset                                | Official MiCA terminology                              |
+| oferta publiczna                | offer to the public                         | MiCA terminology                                       |
+| dopuszczenie do obrotu          | admission to trading                        | MiCA terminology                                       |
+| integralność rynku              | market integrity                            | Regulatory objective                                   |
+
+Suggested phrasing:
+- Recalculating the hashes does not make an invalid transaction valid.
+- An oracle supplies information; it does not guarantee that the information is true.
+- Automatic performance is not the same as legal entitlement to performance.
+- A hard fork can change the protocol without establishing that the change is legally justified.
+
+* III. Law as Code and formal reasoning
+| Polski                  | English                                    | Usage                                                    |
+|-------------------------+--------------------------------------------+----------------------------------------------------------|
+| formalizacja prawa      | legal formalisation / formalisation of law | Formal representation of legal rules                     |
+| informatyka prawnicza   | legal informatics                          | Research field                                           |
+| system ekspertowy       | expert system                              | Rule-based reasoning system                              |
+| przepis prawny          | legal provision / statutory provision      | A provision of legislation                               |
+| tekst prawny            | legal text                                 | Distinguish from a formal model                          |
+| wykładnia prawa         | legal interpretation                       | Not merely translation                                   |
+| przesłanka              | condition / premise                        | Condition in an eligibility rule; premise in reasoning   |
+| przesłanka wyłączająca  | exclusion / disqualifying condition        | A condition preventing entitlement under the rule        |
+| uprawnienie             | right / entitlement                        | Entitlement in a benefit example                         |
+| świadczenie socjalne    | benefit                                    | Do not use performance in this context                   |
+| pełnoletność            | adulthood / age of majority                | Legal status                                             |
+| kryterium dochodowe     | income criterion / income threshold        | Eligibility requirement                                  |
+| implikacja materialna   | material implication                       | Logical connective                                       |
+| równoważność            | biconditional / equivalence                | Biconditional as a connective                            |
+| norma deontyczna        | deontic norm                               | A normative requirement                                  |
+| wnioskowanie            | inference / reasoning                      | Drawing conclusions                                      |
+| język dziedzinowy       | domain-specific language (DSL)             | L4                                                       |
+| obowiązek               | obligation / duty                          | Legal duty; not a factual necessity                      |
+| termin                  | deadline / time limit                      | Avoid the false friend term when referring to a deadline |
+| dłużnik                 | debtor                                     | A party owing an obligation                              |
+| wierzyciel              | creditor                                   | A party entitled to performance                          |
+| stan                    | state                                      | Formal model or program state                            |
+| przejście               | transition                                 | Change between states                                    |
+| semantyka operacyjna    | operational semantics                      | Meaning in terms of execution or transitions             |
+| weryfikacja formalna    | formal verification                        | Checking properties of a formal model or program         |
+| legislacja              | legislation / legislative process          | The enactment process where appropriate                  |
+| czytelny dla człowieka  | human-readable                             | Legal text                                               |
+| przetwarzalny maszynowo | machine-processable                        | More than a digital image or PDF                         |
+| czytelny maszynowo      | machine-readable                           | Structured, readable by a machine                        |
+| pierwszeństwo           | precedence / priority                      | Which representation prevails                            |
+
+Suggested phrasing:
+- The formula states a sufficient condition for entitlement in this model, not necessarily a necessary condition.
+- Formal verification cannot establish that the formal model faithfully represents the law.
+- Which version should prevail if the legal text and its executable representation diverge?
+
+* IV. Limits of automation and the rule of law
+| Polski                       | English                                    | Usage                                                                                 |
+|------------------------------+--------------------------------------------+---------------------------------------------------------------------------------------|
+| otwarta tekstowość           | open texture                               | Hart; not simply ambiguity                                                            |
+| nieostrość                   | vagueness                                  | Indeterminate boundaries                                                              |
+| wieloznaczność               | ambiguity                                  | More than one possible meaning                                                        |
+| klauzula generalna           | open-ended legal standard / general clause | Context-dependent; avoid assuming a common-law equivalent                             |
+| dobra wiara                  | good faith                                 | Legal meaning depends on jurisdiction                                                 |
+| słuszność                    | fairness / equity                          | Equity may denote a distinct common-law tradition; use fairness in general discussion |
+| uzasadniony interes          | legitimate interest                        | Context-dependent legal concept                                                       |
+| celowa niedookreśloność      | deliberate underspecification              | Levy's contract critique                                                              |
+| świadome nieegzekwowanie     | deliberate non-enforcement                 | A choice not to enforce a right                                                       |
+| sztywność                    | rigidity                                   | Cost of inflexible automation                                                         |
+| swoboda decyzyjna            | discretion                                 | Distinguish lawful discretion from arbitrariness                                      |
+| decyzja interpretacyjna      | interpretive choice                        | Decisions made before implementation                                                  |
+| kompetencja prawotwórcza     | law-making authority                       | Formal authority versus actual influence                                              |
+| praworządność                | the rule of law                            | Not simply legality                                                                   |
+| kontrola sądowa              | judicial review                            | Review of administrative decisions; scope depends on jurisdiction                     |
+| zaskarżenie                  | challenge / appeal                         | Appeal refers to a specific procedural remedy                                         |
+| środek prawny                | legal remedy                               | Available means of protection                                                         |
+| podstawa rozstrzygnięcia     | basis for a decision                       | Reasons and legal grounds                                                             |
+| odpowiedzialność             | responsibility / liability                 | Liability when legal consequences are at issue                                        |
+| przesłanki odpowiedzialności | conditions of liability                    | Relevant legal elements                                                               |
+| związek przyczynowy          | causation / causal link                    | An element of liability                                                               |
+| stan faktyczny               | factual circumstances / facts of the case  | Not always a formal computational state                                               |
+| prawodawca                   | legislature / lawmaker                     | Legislature for the legislative institution                                           |
+
+Suggested phrasing:
+- Open texture does not mean that no part of a legal rule can be formalised.
+- Designing a system involves interpretive choices before it is deployed.
+- A technically correct implementation may still rest on a legally incorrect model.
+- Access to source code alone does not guarantee an effective legal remedy.
+
+* Transitions between the four parts
+- Part I → II: We can now move from the theoretical distinction between regulation and law to a concrete technological architecture: Bitcoin.
+- Part II → III: So far, we have considered how code regulates behaviour. Let us reverse the direction of the inquiry and ask how legal rules can be represented in code.
+- Part III → IV: Formalisation is possible, but that does not settle whether it is desirable, complete or legally authoritative. These are the questions for our final section.
