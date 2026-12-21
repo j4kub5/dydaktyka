@@ -1,0 +1,392 @@
+#+TITLE: Code as Law – Law as Code
+#+SUBTITLE: Normativity, Technological Architecture and the Limits of Legal Formalisation
+#+LANGUAGE: en
+#+AUTHOR: Jakub J. Szczerbowski
+#+OPTIONS: num:nil toc:nil date:nil timestamp:nil tags:nil
+
+* I. Law, code and normativity
+- /Code as (is) Law/ – code as a mechanism for regulating behaviour.
+- /Law as Code/ – the formalisation of law in a machine-processable form.
+- /Law of Code/ – law as a regulator of technology.
+
+*Can code perform the function of law without itself being law?*
+
+:NOTES:
+Part I: 15 min, including the introduction. Outline the three perspectives. Distinguish regulation from legal validity. Law of Code is a working analytical category, not the name of a unified legal doctrine.
+:END:
+
+** Lessig's four modalities of regulation
+| Modality     | Example             |
+|--------------+---------------------|
+| Law          | Parking prohibition |
+| Social norms | Social disapproval  |
+| Market       | Parking fee         |
+| Architecture | Physical barrier    |
+
+Code is the digital counterpart of architecture.
+
+:NOTES:
+The four modalities can operate simultaneously and reinforce one another. For example, the law may require a physical barrier to be installed. Lessig, Code and Other Laws of Cyberspace (1999); Code Is Law (2000).
+:END:
+
+** Must not versus cannot
+| Legal prohibition             | Technical constraint                                              |
+|-------------------------------+-------------------------------------------------------------------|
+| Entry is prohibited           | A barrier prevents entry                                          |
+| A violation remains possible  | Under normal operating conditions, the action cannot be performed |
+| A sanction may follow ex post | The constraint operates ex ante                                   |
+
+- A normative requirement is not the same as a factual possibility of acting.
+- The effectiveness of a constraint does not establish its legitimacy.
+
+:NOTES:
+A barrier may fail, and law can also operate preventively; the table presents ideal types. Ask whether it would be justified to prevent an ambulance from entering. Lessig; Yeung (2019).
+:END:
+
+** Legal rules and protocol rules
+- Hart: primary and secondary rules; the internal aspect of rules.
+- Regulative rules govern behaviour.
+- Constitutive rules help create an institution or define the conditions under which an act counts as an act within that institution.
+- Among other things, a protocol defines what counts as a valid transaction.
+
+:NOTES:
+Hart, The Concept of Law. Associate the regulative/constitutive distinction especially with Searle; do not equate it with Hart's distinction. The rule of recognition is a social practice among officials, not a consensus algorithm. Protocols and their governance may provide an analogy, but do not prove the existence of a legal system.
+:END:
+
+* II. Code as Law
+** The origins of Bitcoin
+- The 2008 financial crisis as historical context.
+- Satoshi Nakamoto: Bitcoin (2008); launch of the network (2009).
+- Electronic payments without having to trust a central intermediary.
+- The double-spending problem.
+
+:NOTES:
+Part II: 45 min. Origins of Bitcoin 5 min, hash functions 6 min, blockchain 8 min, vending machine 5 min, smart contracts 8 min, The DAO 9 min, Law of Code 4 min. The financial crisis provides context; it does not establish Nakamoto's sole motivation. Source: https://bitcoin.org/bitcoin.pdf
+:END:
+
+*** Can a protocol replace an intermediary?
+- Digital signatures: authorising the spending of funds.
+- Distributed validation: checking compliance with the rules.
+- Consensus: reaching agreement on the history of the ledger.
+- Trust does not disappear: what we trust and how trust is distributed change.
+
+:NOTES:
+Distinguish cryptography, validation, selection of the ledger history and protocol governance. Bitcoin does not eliminate all intermediaries in real-world applications. Wright and De Filippi (2015).
+:END:
+
+** Hash functions
+*** Hash 1.0
+Assign each letter its position in the English alphabet (A = 1, B = 2, ..., Z = 26).
+
+| Letter (DEAL) | Value |
+|---------------+-------|
+| D             |     4 |
+| E             |     5 |
+| A             |     1 |
+| L             |    12 |
+|---------------+-------|
+| HASH (sum)    |    22 |
+
+What happens if we rearrange the letters to form LEAD?
+
+:NOTES:
+This is a teaching example, not a cryptographic hash function. DEAL and LEAD have the same sum, 22. Adding letter values cannot distinguish anagrams; different inputs may produce the same hash (a collision).
+:END:
+
+*** Hash 2.0 – DEAL and LEAD
+| DEAL | Position | Value × position |
+|------+----------+------------------|
+| D    |        1 |                4 |
+| E    |        2 |               10 |
+| A    |        3 |                3 |
+| L    |        4 |               48 |
+|------+----------+------------------|
+| HASH |          |               65 |
+
+| LEAD | Position | Value × position |
+|------+----------+------------------|
+| L    |        1 |               12 |
+| E    |        2 |               10 |
+| A    |        3 |                3 |
+| D    |        4 |               16 |
+|------+----------+------------------|
+| HASH |          |               41 |
+
+:NOTES:
+Both sums have been checked. Weighting letters by their position distinguishes these particular anagrams, but still provides neither collision resistance nor preimage resistance. For example, AA and C both produce 3 when inputs of different lengths are allowed. Emphasise that hashing is not encryption.
+:END:
+
+** Blockchain as regulatory architecture
+*** A correctly linked blockchain
+| Feature       | Block 1              | Block 2              | Block 3             |
+|---------------+----------------------+----------------------+---------------------|
+| Transaction 1 | Adam → Eva: 5 BTC    | Eva → John: 2 BTC    | John → Adam: 1 BTC  |
+| Transaction 2 | John → Olivia: 3 BTC | Olivia → Adam: 1 BTC | Eva → Olivia: 2 BTC |
+| Transaction 3 | Olivia → John: 1 BTC | Adam → Olivia: 2 BTC | Olivia → Eva: 1 BTC |
+| Previous hash | 0000                 | A1B2                 | C3D4                |
+| Block hash    | A1B2                 | C3D4                 | E5F6                |
+
+Each block refers to the hash of the preceding block.
+
+:NOTES:
+The hashes are fictional labels and the ledger is a simplified illustration: it omits the coinbase transaction, the UTXO structure, signatures, other block-header data and proof of work. The first block in this example is not Bitcoin's actual genesis block.
+:END:
+
+*** An attempt to tamper with the ledger
+| Feature       | Block 1 (altered)    | Block 2 (original)   | Block 3 (original)  |
+|---------------+----------------------+----------------------+---------------------|
+| Transaction 1 | Adam → Eva: 0 BTC    | Eva → John: 2 BTC    | John → Adam: 1 BTC  |
+| Transaction 2 | John → Olivia: 3 BTC | Olivia → Adam: 1 BTC | Eva → Olivia: 2 BTC |
+| Transaction 3 | Olivia → John: 1 BTC | Adam → Olivia: 2 BTC | Olivia → Eva: 1 BTC |
+| Previous hash | 0000                 | A1B2                 | C3D4                |
+| Block hash    | A9B0                 | C3D4                 | E5F6                |
+
+Block 2 refers to a different hash from the hash of the altered block 1.
+
+:NOTES:
+A9B0 is an illustrative hexadecimal label for the hash of the altered block. Ask whether it would be sufficient to recalculate all subsequent hashes.
+:END:
+
+*** Why is recalculating the hashes not enough?
+- It is possible to calculate new hashes for the altered data and the subsequent blocks.
+- This does not guarantee the validity of transactions or acceptance of the history by other nodes.
+- In Bitcoin, the validation and proof-of-work requirements must be satisfied.
+- Among valid chains, nodes select the history with the greatest cumulative proof of work.
+
+:NOTES:
+Distinguish modifying a local copy from reorganising the accepted chain. Even greater computing power cannot force correctly validating nodes to accept transactions that violate the rules. Chain reorganisations are possible; immutability is conditional rather than absolute.
+:END:
+
+*** The protocol as regulatory architecture
+| Situation                              | Consequence                                      |
+|----------------------------------------+--------------------------------------------------|
+| Breach of a legal rule                 | A possible sanction or other legal consequence   |
+| Operation contrary to validation rules | Rejection by a correctly functioning node        |
+| Change to protocol rules               | Possible modification or splitting of the system |
+
+*Do protocol rules constitute a separate normative order?*
+
+:NOTES:
+Introduce lex cryptographia as a concept proposed in legal scholarship (Wright and De Filippi, 2015), not as an undisputed legal classification. Distinguish the technical validity of a transaction from its legal validity.
+:END:
+
+** Smart contracts
+*** A vending machine
+- Select a product.
+- Pay the required amount.
+- The machine dispenses the product if the conditions are met.
+- The rule governing performance is embedded in the design of the machine.
+
+What happens if the machine dispenses a product even though the contract is invalid?
+
+:NOTES:
+Discuss Szabo's vending-machine analogy for smart contracts. Other scenarios: an incorrect price, a defective product or a payment error. Distinguish the operation of the machine from private-law consequences and legal claims. Do not assume that every transaction entered into by a minor is invalid.
+:END:
+
+*** Smart contract: program or legal contract?
+- Nick Szabo: a concept predating blockchain (1997).
+- In a blockchain context: a program that changes the state of the system according to specified rules.
+- A contract in the legal sense may be linked to such a program.
+- Not every smart contract is a legal contract, and not every legal contract is a smart contract.
+
+:NOTES:
+Self-execution is shorthand: execution takes place when the program is invoked and the relevant conditions are met. It does not imply that every operation is triggered spontaneously. Szabo (1997); Szczerbowski (2017); Governatori et al. (2018).
+:END:
+
+*** Oracles
+| Component      | Function                             |
+|----------------+--------------------------------------|
+| External world | Delivery of goods                    |
+| Oracle         | Supplies information about delivery  |
+| Smart contract | Releases funds according to the rule |
+
+- Is the information accurate?
+- Who is responsible if it is wrong?
+- Is the payment legally due?
+
+:NOTES:
+This is a hypothetical example. A blockchain cannot independently establish whether delivery has actually taken place; the program operates on supplied data. Data sources may be centralised or distributed; decentralisation does not guarantee accuracy.
+:END:
+
+*** Self-execution and the limits of enforcement
+- Technical performance of an obligation ≠ legal entitlement to that performance.
+- The invalidity of a contract need not prevent the program from executing.
+- Restitutionary claims may still exist.
+- The possibility of a technical correction depends on the system's design.
+
+:NOTES:
+Example: an erroneous payment triggered by an incorrect oracle report. Consider a claim for restitution under the applicable private law, without prejudging the outcome of an individual case. Levy (2017); Governatori et al. (2018).
+:END:
+
+** The DAO and governance
+*** The DAO – a code-based organisation
+- The DAO: a project on Ethereum in 2016.
+- Rules for managing funds and making decisions encoded in smart contracts.
+- Exploitation of a vulnerability in the program.
+- A conflict between the outcome of code execution and the purpose of the organisation.
+
+:NOTES:
+Do not equate the specific project known as The DAO with all decentralised autonomous organisations (DAOs). DuPont, Experiments in Algorithmic Governance, in Bitcoin and Beyond; Ethereum Foundation, Hard Fork Completed (20 July 2016).
+:END:
+
+*** Hard fork: who has the final say?
+- 20 July 2016: a change to Ethereum's rules made recovery of funds possible.
+- Some participants continued the chain without that change: Ethereum Classic.
+- Code can be changed when participants adopt different rules.
+
+*Which matters more: the immutability of a rule or the purpose it was meant to serve?*
+
+:NOTES:
+The hard fork introduced a special state change; it did not simply erase the entire history. Do not portray the decision as unanimous or as a court judgment. Source: https://blog.ethereum.org/en/2016/07/20/hard-fork-completed
+:END:
+
+** Law of Code – law regulating code
+- MiCA: Regulation (EU) 2023/1114 on markets in crypto-assets.
+- Regulates, among other things, offers to the public, admission to trading and the provision of crypto-asset services.
+- Protection of market participants and market integrity.
+- Technological autonomy does not automatically place technology outside the reach of law.
+
+:NOTES:
+Present MiCA as an example of legal regulation of the crypto-asset market, without discussing token classification or national implementing provisions in detail. MiCA has a defined personal and material scope and specific exclusions; it is not a general law governing computer code. Source: https://eur-lex.europa.eu/eli/reg/2023/1114/oj?locale=en
+:END:
+
+* III. Law as Code
+** The history of legal formalisation
+- Legal informatics and expert systems.
+- Sergot et al. (1986): /The British Nationality Act as a Logic Program/.
+- Formal representation of statutory provisions on nationality.
+- Reasoning from a model of law and factual information.
+
+:NOTES:
+Part III: 15 min. History of formalisation 3 min, logical rules 4 min, L4 5 min, Rules as Code 3 min. The 1986 paper concerned the British Nationality Act 1981. Do not suggest that the program replaced the statute or the authorities responsible for applying it.
+:END:
+
+** Law as a system of logical rules
+Hypothetical statutory provision:
+
+An adult is entitled to a benefit if their monthly income does not exceed EUR 1,000, unless they reside in an institution providing full-time accommodation and support.
+
+- A – adulthood; D – the income criterion is satisfied.
+- I – the exclusion applies; S – entitlement to the benefit.
+
+A ∧ D ∧ ¬I → S
+
+:NOTES:
+This is a simplified representation of the direction of the rule, not a statement of the law in force. The monthly period and euro threshold are hypothetical teaching assumptions, not a currency conversion or an actual eligibility threshold. The implication does not allow us automatically to infer the absence of an entitlement from the absence of a condition; other legal grounds may exist. A, D and I require interpretation. A biconditional may be used in a closed model of the sole basis for entitlement, but that is an additional modelling assumption. Do not equate material implication with a deontic norm.
+:END:
+
+** L4 – a programming language for law
+- A domain-specific language (DSL) for the formal representation of rules.
+- Obligations, entitlements, deadlines and conditions.
+- Modelling the performance of a contract over time.
+- Analysing formal properties of the model.
+
+Conceptual example: a debtor must pay within 30 days. What happens when the deadline expires?
+
+:NOTES:
+Watt, Goodenough and Wong (2023), DOI 10.3233/FAIA230954: operational semantics of norms, states, transitions and time. The example is expressed in natural language, not in L4 syntax. No live execution of a program is planned. Verification of a model does not establish its conformity with the law.
+:END:
+
+** Rules as Code
+- Human-readable legal text.
+- A machine-processable formal representation.
+- The possibility of developing both representations together during the legislative process.
+- Examples of applications: benefits, taxation and public administration.
+
+Which representation should prevail if the two diverge?
+
+:NOTES:
+Mohun and Roberts (OECD, 2020); Kennedy (2024). Rules as Code is neither synonymous with publishing legislation in PDF format nor limited to the automation of decisions. The official status of a machine-readable representation depends on the legal system; do not assume that it takes precedence.
+:END:
+
+* IV. Critical perspectives and synthesis
+** The open texture of law
+- Vagueness of concepts and unforeseen cases.
+- Open-ended legal standards: good faith, fairness, legitimate interest.
+- The need to interpret facts and norms.
+
+Can we anticipate and code every future case?
+
+:NOTES:
+Part IV: 15 min; about 2 min for each of the first five critical topics, 5 min for synthesis and discussion. Hart: open texture; do not reduce it to ambiguity alone. Elements of a legal standard may be formalised, but this does not establish the completeness of the formalisation.
+:END:
+
+** The advantages of not automating law
+- Parties do not always wish to enforce every right.
+- Deliberate underspecification allows a contract to adapt to circumstances.
+- Fairness and case-specific decision-making.
+- The cost of rigidity in automatic performance.
+
+:NOTES:
+Levy (2017) analyses the social functions of deliberately underspecified contractual terms and deliberate non-enforcement. Example: a creditor allows a debtor to pay late in order to preserve their working relationship. Automation can incorporate mechanisms for exceptions, but someone must define their limits.
+:END:
+
+** The programmer as an interpreter of law
+- Legal text → interpretation → model → implementation → result.
+- Interpretive choices are made when constructing the model.
+- Correctness of the program relative to the model does not guarantee the legal correctness of the model.
+
+Can a design decision effectively change the scope of legal entitlements?
+
+:NOTES:
+Do not attribute formal law-making authority to the programmer simply on the basis of their technical role. Discuss the responsibility of the commissioning institution and the roles of lawyers and designers. Distinguish formal authority from actual influence.
+:END:
+
+** The rule of law and judicial review
+- Accessibility and intelligibility of rules.
+- The ability to identify the basis for a decision.
+- Effective review and the possibility of challenging an erroneous result.
+- The possibility of correction and protection of individual rights.
+
+:NOTES:
+Kennedy (2024): judicial review of software-mediated administration, incorrect translation of rules and the risk of making rules excessively rigid. Diver (2021): the legitimacy of code design. Access to source code alone does not guarantee intelligibility or the effectiveness of a legal remedy.
+:END:
+
+** Liability for errors in code
+| Level                    | Example of an error           |
+|--------------------------+-------------------------------|
+| Legislature              | Inconsistent legislation      |
+| Interpretation and model | An exception is omitted       |
+| Implementation           | An incorrect condition        |
+| Data and operation       | Incorrect factual information |
+
+Who should bear liability for an erroneous result?
+
+:NOTES:
+The table identifies sources of risk; it does not determine who is legally liable. Liability depends on the applicable legal basis, powers and duties, contractual or other legal relationships, the relevant conditions of liability and causation.
+:END:
+
+** Can code replace law?
+- Code can regulate behaviour without itself being law.
+- Formalising law does not eliminate legal interpretation.
+- Automatic performance does not guarantee compliance with law.
+- Automation can shift power to the design stage of a system.
+
+*Would we want every legal rule to be technically impossible to violate?*
+
+:NOTES:
+Concluding discussion: compare the vending machine, Bitcoin, The DAO and the hypothetical benefit. Ask where human discretion and a mechanism for changing the rule should be retained.
+:END:
+
+* Reading list
+** Jurisprudence and Code as Law
+- H.L.A. Hart, /The Concept of Law/, 1961 (first English edition; Polish translation cited in the source: 1998).
+- L. Lessig, [[https://www.harvardmagazine.com/2000/01/code-is-law-html][Code Is Law]], 2000.
+- N. Szabo, [[https://doi.org/10.5210/fm.v2i9.548][Formalizing and Securing Relationships on Public Networks]], 1997.
+- A. Wright, P. De Filippi, [[https://ssrn.com/abstract=2580664][Decentralized Blockchain Technology and the Rise of Lex Cryptographia]], 2015.
+- K.E.C. Levy, [[https://doi.org/10.17351/ests2017.107][Book-Smart, Not Street-Smart]], 2017.
+- Q. DuPont, /Experiments in Algorithmic Governance/, in /Bitcoin and Beyond/, ed. M. Campbell-Verduyn.
+- K. Yeung, [[https://doi.org/10.1111/1468-2230.12399][Regulation by Blockchain]], 2019.
+- J.J. Szczerbowski, /Lex cryptographia/, 2018.
+
+** Law as Code and the rule of law
+- M.J. Sergot et al., [[https://doi.org/10.1145/5689.5920][The British Nationality Act as a Logic Program]], 1986.
+- G. Governatori et al., [[https://doi.org/10.1007/s10506-018-9223-3][On Legal Contracts, Imperative and Declarative Smart Contracts, and Blockchain Systems]], 2018.
+- S.J. Watt, O. Goodenough, M.W. Wong, [[https://doi.org/10.3233/FAIA230954][Deontics and Time in Contracts: An Executable Semantics for the L4 DSL]], 2023.
+- J. Mohun, A. Roberts, [[https://doi.org/10.1787/3afe6ba5-en][Cracking the Code]], 2020.
+- L. Diver, [[https://doi.org/10.1080/17579961.2021.1977217][Digisprudence: The Design of Legitimate Code]], 2021.
+- R. Kennedy, [[https://doi.org/10.1080/17579961.2024.2313801][Rules as Code and the Rule of Law]], 2024.
+
+* Thank you!
+You can find me at:
+https://www.uni.lodz.pl/pracownicy/jakub-szczerbowski
